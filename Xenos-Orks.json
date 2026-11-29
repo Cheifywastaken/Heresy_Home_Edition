@@ -77,6 +77,7 @@
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
             ],
+            "entryLinks": [{"name": "Slugga", "id": "8951-a781-049c-2edb", "hidden": false, "import": true, "targetId": "8768-7448-0127-7f69", "type": "selectionEntry"}],
             "profiles": [
               {
                 "name": "Slugga Nob",
@@ -85,7 +86,7 @@
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
-                  {"name": "Type", "$text": "Infantry", "typeId": "50fc-9241-d4a2-045b"},
+                  {"name": "Type", "$text": "Infantry, (Light)", "typeId": "50fc-9241-d4a2-045b"},
                   {"name": "M", "$text": "6", "typeId": "a106-a779-d272-5e93"},
                   {"name": "WS", "$text": "5", "typeId": "253c-d694-4695-c89e"},
                   {"name": "BS", "$text": "2", "typeId": "0cd5-b269-e3bc-028b"},
@@ -100,6 +101,48 @@
                   {"name": "IN", "$text": "5", "typeId": "29c5-925d-5b1d-1e77"},
                   {"name": "SAV", "$text": "6+", "typeId": "03bd-4ecb-351d-143b"},
                   {"name": "INV", "$text": "", "typeId": "a951-a772-7ce0-0b64"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "May exchange choppa with 1 of the following",
+                "id": "c571-d1f2-1af1-8d20",
+                "hidden": false,
+                "constraints": [
+                  {"id": "9853-fd1e-7a20-d832", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ab6c-3ec8-6bea-a2d3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Choppa", "id": "cc69-c18f-e78c-77d4", "hidden": false, "import": true, "sortIndex": 1, "targetId": "f69b-a644-93df-d526", "type": "selectionEntry"},
+                  {"name": "Chainaxe", "id": "8f93-96ba-612d-0851", "hidden": false, "import": true, "sortIndex": 2, "targetId": "31a4-f8de-de6d-1fd9", "type": "selectionEntry"},
+                  {
+                    "name": "Big choppa",
+                    "id": "8382-b35d-c9a6-c65b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "e00c-a21f-04f2-caa2",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                  },
+                  {
+                    "name": "Power Klaw",
+                    "id": "7dfe-5016-0933-70e4",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "8339-5261-c2e1-7f7e",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 20}]
+                  },
+                  {
+                    "name": "Power axe",
+                    "id": "ad97-1bbf-c86b-0777",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4861-b77a-620c-f0d6",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                  }
                 ]
               }
             ]
@@ -178,7 +221,7 @@
                 "typeId": "a76f-8e23-8c3e-166d",
                 "typeName": "Profile",
                 "characteristics": [
-                  {"name": "Type", "$text": "Infantry", "typeId": "50fc-9241-d4a2-045b"},
+                  {"name": "Type", "$text": "Infantry, (Light)", "typeId": "50fc-9241-d4a2-045b"},
                   {"name": "M", "$text": "6", "typeId": "a106-a779-d272-5e93"},
                   {"name": "WS", "$text": "4", "typeId": "253c-d694-4695-c89e"},
                   {"name": "BS", "$text": "2", "typeId": "0cd5-b269-e3bc-028b"},

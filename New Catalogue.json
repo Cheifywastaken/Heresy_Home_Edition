@@ -72,6 +72,76 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Big choppa",
+        "id": "e00c-a21f-04f2-caa2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Shred (X)",
+            "id": "ab7c-90a6-9a5f-2fed",
+            "hidden": false,
+            "targetId": "d01e-f96b-b5c1-8fb1",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Shred (6+)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Big choppa",
+            "id": "bafa-abd4-01a5-2d90",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "IM", "$text": "-1", "typeId": "6eec-4093-f946-1014"},
+              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
+              {"name": "SM", "$text": "+2", "typeId": "4505-de6f-d4ae-6280"},
+              {"name": "AP", "$text": "5", "typeId": "a014-126b-3b7b-27e8"},
+              {"name": "D", "$text": "2", "typeId": "6a9d-4feb-065a-33e7"},
+              {"name": "Special Rules", "$text": "Shred (6+)", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Traits", "$text": "Choppa", "typeId": "76e3-c188-bc65-3467"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Power Klaw",
+        "id": "8339-5261-c2e1-7f7e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Rending (X)",
+            "id": "f5d3-748d-088b-0919",
+            "hidden": false,
+            "targetId": "167f-2a64-6e61-505b",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Rending (6+)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Power Klaw",
+            "id": "4251-8f4e-f8fd-0d9b",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "IM", "$text": "-3", "typeId": "6eec-4093-f946-1014"},
+              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
+              {"name": "SM", "$text": "+4", "typeId": "4505-de6f-d4ae-6280"},
+              {"name": "AP", "$text": "2", "typeId": "a014-126b-3b7b-27e8"},
+              {"name": "D", "$text": "2", "typeId": "6a9d-4feb-065a-33e7"},
+              {"name": "Special Rules", "$text": "Rending (6+)", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
+            ]
+          }
+        ]
       }
     ]
   }
