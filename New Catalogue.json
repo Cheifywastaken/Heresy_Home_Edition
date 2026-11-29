@@ -10,6 +10,32 @@
     "revision": 1,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Special Rules", "id": "5435-93b5-509b-4ec5", "targetId": "106b-693b-99f2-00c3", "type": "catalogue"}],
+    "sharedProfiles": [
+      {
+        "name": "Xenos",
+        "id": "34b2-9502-430e-1c7f",
+        "hidden": false,
+        "typeId": "d5a9-9164-1e30-7a35",
+        "typeName": "Traits",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d5eb-0b8b-0f26-6233"}]
+      },
+      {
+        "name": "Prophet of the Waaagh!",
+        "id": "5978-a7f8-6f59-37ff",
+        "hidden": false,
+        "typeId": "d5a9-9164-1e30-7a35",
+        "typeName": "Traits",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d5eb-0b8b-0f26-6233"}]
+      }
+    ],
+    "sharedRules": [
+      {
+        "name": "Mob Rule (X)",
+        "id": "41e9-2399-7994-ffab",
+        "description": "**Orks in large numbers gain benefits to one of their Advanced Characteristics, but also have drawbacks to their Intelligence.**\n\n\nIf the total number of Models in a Unit with a variant of this Special Rule is 10 or more, then all Models with a variant of this Special Rule gains a positive modifier of +1 to any Characteristics that is the value of X. However, whenever receiving a benefit from this Special Rule, a Model also suffers a negative modifier of -1 to their Intelligence Characteristic. If the number of Models drops below 10, these modifiers no longer apply. ",
+        "hidden": false
+      }
+    ],
     "sharedSelectionEntries": [
       {
         "name": "Choppa",
@@ -139,6 +165,57 @@
               {"name": "D", "$text": "2", "typeId": "6a9d-4feb-065a-33e7"},
               {"name": "Special Rules", "$text": "Rending (6+)", "typeId": "ebe0-7b28-b40c-694e"},
               {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stikkbombs",
+        "id": "01f8-188b-6fa5-4dc3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Blast (X)",
+            "id": "cfdc-3b2a-58e5-3dcf",
+            "comment": "3\"",
+            "hidden": false,
+            "targetId": "8687-05f8-7034-412c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Blast (3\")"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Stikkbombs",
+            "id": "04e5-6a83-c575-8d6c",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "6", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "3", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "6", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Blast (3\")", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Assault", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          },
+          {
+            "name": "Stikkbombs",
+            "id": "bc69-652b-3d7c-04f4",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {"name": "Summary", "$text": "**Stikkbombs can be used to make attacks during the Volley Step.**", "typeId": "8e7d-a0ae-fd85-983c"},
+              {
+                "name": "Description",
+                "$text": "When making Volley Attacks during Step 4 of the Charge Procedure with a Unit that includes at least one Model with stikkbombs, the Controlling Player may choose to make a single attack with a stikkbomb instead of making a normal Shooting Attack using the following profile:",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
             ]
           }
         ]
