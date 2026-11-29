@@ -131,8 +131,30 @@
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
             ],
             "entryLinks": [
-              {"name": "Slugga", "id": "d277-346a-316e-3564", "hidden": false, "import": true, "targetId": "8768-7448-0127-7f69", "type": "selectionEntry"},
-              {"name": "Choppa", "id": "73b9-1e37-086c-376a", "hidden": false, "import": true, "targetId": "f69b-a644-93df-d526", "type": "selectionEntry"}
+              {
+                "name": "Slugga",
+                "id": "6337-34a9-7632-c47e",
+                "hidden": false,
+                "import": true,
+                "targetId": "8768-7448-0127-7f69",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "3567-6b34-add8-a808", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "70ab-9ddc-fca6-30d8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ]
+              },
+              {
+                "name": "Choppa",
+                "id": "efa6-1df0-17c9-f5f0",
+                "hidden": false,
+                "import": true,
+                "targetId": "f69b-a644-93df-d526",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "29d6-6335-5d62-a615", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "9f33-cd97-499a-db38", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
             ],
             "modifiers": [
               {
