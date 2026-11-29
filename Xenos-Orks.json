@@ -20,6 +20,16 @@
         "categoryLinks": [{"name": "Troops", "id": "99b7-74b8-0e69-da3b", "hidden": false, "primary": true, "targetId": "88e6-d373-4152-0dd8"}]
       }
     ],
+    "sharedProfiles": [
+      {
+        "name": "Xenos",
+        "id": "36c3-c922-e1f6-2c29",
+        "hidden": false,
+        "typeId": "d5a9-9164-1e30-7a35",
+        "typeName": "Traits",
+        "characteristics": [{"name": "Description", "$text": "Xenos", "typeId": "d5eb-0b8b-0f26-6233"}]
+      }
+    ],
     "sharedSelectionEntries": [
       {
         "name": "Slugga Boyz Mob",

@@ -65168,7 +65168,6 @@
         "id": "bd82-19b9-0923-5da2",
         "hidden": false,
         "typeId": "e7bb-e864-2195-b3f7",
-        "typeName": "Cybertheurgic Rite",
         "characteristics": [{"name": "Difficulty:", "typeId": "86d3-2d27-fd61-d020"}, {"name": "Range:", "typeId": "af46-4595-7eda-1c84"}]
       },
       {
