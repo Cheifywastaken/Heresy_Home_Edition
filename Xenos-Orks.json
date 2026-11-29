@@ -162,6 +162,12 @@
                 "type": "decrement",
                 "value": 1,
                 "conditions": [{"childId": "21e4-bdd6-aa60-6f2e", "childName": "Slugga Nob", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+              },
+              {
+                "field": "e300-58b2-2ed4-4000",
+                "type": "decrement",
+                "value": 1,
+                "conditions": [{"childId": "21e4-bdd6-aa60-6f2e", "childName": "Slugga Nob", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
               }
             ],
             "profiles": [
