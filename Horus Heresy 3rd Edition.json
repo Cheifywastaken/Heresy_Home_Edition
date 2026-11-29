@@ -4307,6 +4307,22 @@
                           {"childId": "079a-11b5-abfa-96da", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1},
                           {"childId": "079a-11b5-abfa-96da", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}
                         ]
+                      },
+                      {
+                        "comment": "Orks",
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "be1d-e8af-2666-d20e",
+                            "childName": "Xenos-Orks",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {"childId": "be1d-e8af-2666-d20e", "childName": "Xenos-Orks", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
                       }
                     ]
                   }

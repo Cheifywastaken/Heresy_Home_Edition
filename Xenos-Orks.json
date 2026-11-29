@@ -8,6 +8,7 @@
     "library": false,
     "revision": 1,
     "type": "catalogue",
+    "catalogueLinks": [{"name": "New Catalogue (link)", "id": "3129-ca5f-db45-c856", "type": "catalogue"}],
     "entryLinks": [
       {
         "name": "Slugga Boyz Mob",
