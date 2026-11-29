@@ -16,7 +16,7 @@
         "import": true,
         "targetId": "2199-4bfa-2157-152c",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Troops", "id": "29d0-8619-d6ad-c139", "hidden": false, "primary": false, "targetId": "88e6-d373-4152-0dd8"}]
+        "categoryLinks": [{"name": "Troops", "id": "99b7-74b8-0e69-da3b", "hidden": false, "primary": true, "targetId": "88e6-d373-4152-0dd8"}]
       }
     ],
     "sharedSelectionEntries": [
