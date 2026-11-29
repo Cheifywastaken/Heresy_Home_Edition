@@ -43,7 +43,20 @@
           {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
           {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
         ],
-        "entryLinks": [{"name": "Stikkbombs", "id": "166f-e1c9-96ce-cbb5", "hidden": false, "import": true, "targetId": "01f8-188b-6fa5-4dc3", "type": "selectionEntry"}],
+        "entryLinks": [
+          {
+            "name": "Stikkbombs",
+            "id": "166f-e1c9-96ce-cbb5",
+            "hidden": false,
+            "import": true,
+            "targetId": "01f8-188b-6fa5-4dc3",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "88d2-4811-beaa-ab19", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "dbdd-8e4a-ca94-9097", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
         "infoLinks": [
           {
             "name": "Impact (X)",
@@ -70,7 +83,8 @@
             "targetId": "41e9-2399-7994-ffab",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Mob Rule (CL)"}]
-          }
+          },
+          {"name": "[Allegiance]", "id": "9f9e-7c89-c922-f4f4", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"}
         ],
         "selectionEntries": [
           {

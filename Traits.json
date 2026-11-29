@@ -394,6 +394,14 @@
         "typeId": "d5a9-9164-1e30-7a35",
         "typeName": "Traits",
         "characteristics": [{"name": "Description", "typeId": "d5eb-0b8b-0f26-6233"}]
+      },
+      {
+        "name": "[Orks]",
+        "id": "7304-979d-a405-148b",
+        "hidden": false,
+        "typeId": "d5a9-9164-1e30-7a35",
+        "typeName": "Traits",
+        "characteristics": [{"name": "Description", "$text": "", "typeId": "d5eb-0b8b-0f26-6233"}]
       }
     ],
     "sharedSelectionEntryGroups": [
