@@ -1,0 +1,78 @@
+{
+  "catalogue": {
+    "name": "Xenos-Ork Library",
+    "id": "d228-7ffb-4da6-a24d",
+    "authorName": "",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
+    "gameSystemRevision": 1,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "catalogueLinks": [{"name": "Special Rules", "id": "5435-93b5-509b-4ec5", "targetId": "106b-693b-99f2-00c3", "type": "catalogue"}],
+    "sharedSelectionEntries": [
+      {
+        "name": "Choppa",
+        "id": "f69b-a644-93df-d526",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Impact (X)",
+            "id": "c73f-bc3b-a1aa-9f32",
+            "comment": "A",
+            "hidden": false,
+            "targetId": "6ead-c31c-ab09-2f8c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact (A)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Choppa",
+            "id": "b5ae-a59e-c6b0-17a1",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "IM", "$text": "I", "typeId": "6eec-4093-f946-1014"},
+              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
+              {"name": "SM", "$text": "S", "typeId": "4505-de6f-d4ae-6280"},
+              {"name": "AP", "$text": "-", "typeId": "a014-126b-3b7b-27e8"},
+              {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
+              {"name": "Special Rules", "$text": "Impact (A)", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Traits", "$text": "Choppa", "typeId": "76e3-c188-bc65-3467"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Slugga",
+        "id": "8768-7448-0127-7f69",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Pistol", "id": "173f-976a-f5b7-6dfa", "hidden": false, "targetId": "2bf6-55c8-6810-a71c", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Slugga",
+            "id": "58a8-c1df-964b-2544",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "12", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "6", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Pistol", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

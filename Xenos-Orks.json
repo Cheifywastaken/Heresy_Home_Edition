@@ -8,7 +8,11 @@
     "library": false,
     "revision": 1,
     "type": "catalogue",
-    "catalogueLinks": [{"name": "New Catalogue (link)", "id": "3129-ca5f-db45-c856", "type": "catalogue"}],
+    "catalogueLinks": [
+      {"name": "Weapons", "id": "701a-e8c3-e876-6a0b", "targetId": "a22d-4dd0-c59d-57d3", "type": "catalogue"},
+      {"name": "Special Rules", "id": "a472-2e1c-8141-db1c", "targetId": "106b-693b-99f2-00c3", "type": "catalogue"},
+      {"name": "Xenos-Ork Library", "id": "57ef-4341-f8f3-e99a", "targetId": "d228-7ffb-4da6-a24d", "type": "catalogue"}
+    ],
     "entryLinks": [
       {
         "name": "Slugga Boyz Mob",
@@ -125,6 +129,10 @@
               {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
+            ],
+            "entryLinks": [
+              {"name": "Slugga", "id": "d277-346a-316e-3564", "hidden": false, "import": true, "targetId": "8768-7448-0127-7f69", "type": "selectionEntry"},
+              {"name": "Choppa", "id": "73b9-1e37-086c-376a", "hidden": false, "import": true, "targetId": "f69b-a644-93df-d526", "type": "selectionEntry"}
             ],
             "modifiers": [
               {
