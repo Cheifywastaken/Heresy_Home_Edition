@@ -77,7 +77,20 @@
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
             ],
-            "entryLinks": [{"name": "Slugga", "id": "8951-a781-049c-2edb", "hidden": false, "import": true, "targetId": "8768-7448-0127-7f69", "type": "selectionEntry"}],
+            "entryLinks": [
+              {
+                "name": "Slugga",
+                "id": "8951-a781-049c-2edb",
+                "hidden": false,
+                "import": true,
+                "targetId": "8768-7448-0127-7f69",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "b146-fdcc-ddd7-118c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "952a-d98a-fec4-d9ca", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
             "profiles": [
               {
                 "name": "Slugga Nob",
