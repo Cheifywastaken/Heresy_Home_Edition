@@ -67043,7 +67043,16 @@
                     "type": "or",
                     "conditions": [
                       {"childId": "9396-cc24-458d-d358", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1},
-                      {"childId": "258b-97fb-2366-7348", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1}
+                      {"childId": "258b-97fb-2366-7348", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1},
+                      {
+                        "childId": "be1d-e8af-2666-d20e",
+                        "childName": "Xenos-Orks",
+                        "field": "selections",
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
                     ]
                   }
                 ]
@@ -67090,6 +67099,15 @@
                         "field": "selections",
                         "includeChildForces": true,
                         "includeChildSelections": true,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "be1d-e8af-2666-d20e",
+                        "childName": "Xenos-Orks",
+                        "field": "selections",
                         "scope": "primary-catalogue",
                         "shared": true,
                         "type": "instanceOf",
@@ -67142,6 +67160,22 @@
                     "scope": "primary-catalogue",
                     "shared": true,
                     "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "defaultAmount",
+                "type": "set",
+                "value": "\n",
+                "conditions": [
+                  {
+                    "childId": "be1d-e8af-2666-d20e",
+                    "childName": "Xenos-Orks",
+                    "field": "selections",
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
