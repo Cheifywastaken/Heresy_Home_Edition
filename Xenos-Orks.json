@@ -773,7 +773,7 @@
             "type": "upgrade",
             "constraints": [
               {"id": "06cf-fd35-b735-61b5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 10},
-              {"id": "9e00-d7d8-856c-914f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 40}
+              {"id": "9e00-d7d8-856c-914f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 50}
             ],
             "costs": [
               {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 3},
