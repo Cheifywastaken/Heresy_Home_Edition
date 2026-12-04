@@ -822,7 +822,7 @@
             "type": "upgrade",
             "constraints": [
               {"id": "b239-2cd2-a8e7-d34f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "3dad-e413-9dcc-413f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+              {"id": "3dad-e413-9dcc-413f", "automatic": false, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}
             ],
             "costs": [
               {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 6},
@@ -855,6 +855,7 @@
                     "childId": "709f-d675-b892-a8f1",
                     "childName": "Gretchin",
                     "field": "selections",
+                    "percentValue": false,
                     "repeats": 1,
                     "roundUp": false,
                     "scope": "parent",
