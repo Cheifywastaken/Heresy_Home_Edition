@@ -32,6 +32,15 @@
         "targetId": "87f2-28a4-9a19-6945",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "High Command", "id": "0e6f-1451-08e5-e470", "hidden": false, "primary": true, "targetId": "d9a6-9b5f-b18a-4d63"}]
+      },
+      {
+        "name": "Shoota Boyz Mob",
+        "id": "1fe4-c82e-65f6-bc65",
+        "hidden": false,
+        "import": true,
+        "targetId": "3e1a-9e33-8e41-13cc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Troops", "id": "3137-1877-ecd0-36c0", "hidden": false, "primary": true, "targetId": "88e6-d373-4152-0dd8"}]
       }
     ],
     "sharedSelectionEntries": [
