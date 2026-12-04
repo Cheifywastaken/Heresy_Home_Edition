@@ -786,6 +786,20 @@
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
             ],
+            "entryLinks": [
+              {
+                "name": "Grot blasta",
+                "id": "1df1-71f3-25a6-56d6",
+                "hidden": false,
+                "import": true,
+                "targetId": "6458-c69d-5278-f94f",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "7bc2-78a0-14bc-6f56", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d732-6522-1e0d-5e42", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
             "profiles": [
               {
                 "name": "Gretchin",
@@ -834,6 +848,32 @@
               {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
+            ],
+            "entryLinks": [
+              {
+                "name": "Slugga",
+                "id": "b989-0af0-6cda-e441",
+                "hidden": false,
+                "import": true,
+                "targetId": "8768-7448-0127-7f69",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "b44f-d879-0ddc-a58c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d79c-962f-1f3c-d4b2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Herding stikk",
+                "id": "d8a2-3fcb-f9f0-4422",
+                "hidden": false,
+                "import": true,
+                "targetId": "330d-69f1-f5bd-c132",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "794d-2776-c351-dfea", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "2856-6232-7ba5-5874", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
             ],
             "infoLinks": [
               {

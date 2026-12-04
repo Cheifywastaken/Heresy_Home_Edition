@@ -425,6 +425,66 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Grot blasta",
+        "id": "6458-c69d-5278-f94f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Grot blasta",
+            "id": "15c3-685a-671e-a4b4",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "12", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "3", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "-", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Assault, Auto", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Herding stikk",
+        "id": "330d-69f1-f5bd-c132",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Critical Hit (X)",
+            "id": "02e4-d9d4-fd01-407b",
+            "hidden": false,
+            "targetId": "fe5a-a52a-468f-3f88",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Critical Hit (6+)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Herding stikk",
+            "id": "63b3-f95b-d60f-adc3",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "IM", "$text": "+1", "typeId": "6eec-4093-f946-1014"},
+              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
+              {"name": "SM", "$text": "+1", "typeId": "4505-de6f-d4ae-6280"},
+              {"name": "AP", "$text": "5", "typeId": "a014-126b-3b7b-27e8"},
+              {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
+              {"name": "Special Rules", "$text": "Critical Hit (6+)", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Traits", "$text": "", "typeId": "76e3-c188-bc65-3467"}
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
