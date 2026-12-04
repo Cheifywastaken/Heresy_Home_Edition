@@ -374,7 +374,56 @@
             ]
           }
         ],
-        "infoLinks": [{"name": "[Allegiance]", "id": "9be4-6b83-5294-b576", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"}],
+        "infoLinks": [
+          {"name": "[Allegiance]", "id": "9be4-6b83-5294-b576", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"},
+          {"name": "Prophet of the Waaagh!", "id": "1a84-e1e2-6eb3-8463", "hidden": false, "targetId": "5978-a7f8-6f59-37ff", "type": "profile"},
+          {
+            "name": "Bulky (X)",
+            "id": "e039-f9ce-a117-47ff",
+            "comment": "2",
+            "hidden": false,
+            "targetId": "50ad-a9a5-1f1d-9a25",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Bulky (2)"}]
+          },
+          {
+            "name": "Eternal Warrior (X)",
+            "id": "9770-d53f-5239-a549",
+            "comment": "1",
+            "hidden": false,
+            "targetId": "15b4-9e4a-f361-c5a3",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Eternal Warrior (1)"}]
+          },
+          {
+            "name": "Fear (X)",
+            "id": "04d6-ba68-1660-8f84",
+            "comment": "1",
+            "hidden": false,
+            "targetId": "0ebc-0c92-2209-6393",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Fear (1)"}]
+          },
+          {
+            "name": "Impact (X)",
+            "id": "042f-d63d-4943-deff",
+            "comment": "S",
+            "hidden": false,
+            "targetId": "6ead-c31c-ab09-2f8c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact (S)"}]
+          },
+          {"name": "Implacable Advance", "id": "9772-82cf-b145-820a", "hidden": false, "targetId": "3898-aafb-35e0-141b", "type": "rule"},
+          {
+            "name": "Mob Rule (X)",
+            "id": "4377-a721-5624-dc97",
+            "comment": "LD",
+            "hidden": false,
+            "targetId": "41e9-2399-7994-ffab",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Mob Rule (LD)"}]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Warboss model",
@@ -400,6 +449,18 @@
               {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
+            ],
+            "entryLinks": [
+              {
+                "name": "Attack squig",
+                "id": "679e-5f5f-27f0-8a22",
+                "hidden": false,
+                "import": true,
+                "targetId": "c7b4-df34-35ee-6734",
+                "type": "selectionEntry",
+                "constraints": [{"id": "cd3f-4416-931d-fdb3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+              }
             ],
             "profiles": [
               {
@@ -469,6 +530,15 @@
                         "hidden": false,
                         "import": true,
                         "targetId": "9086-d5d0-db20-1ea3",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                      },
+                      {
+                        "name": "Kustom-shoota",
+                        "id": "5985-4d55-702f-6f42",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "22fb-ba12-8801-d752",
                         "type": "selectionEntry",
                         "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
                       }
@@ -559,7 +629,35 @@
             "entryLinks": [{"name": "Ork Prime Benefits", "id": "1ebd-1c96-d67e-2edb", "hidden": false, "import": true, "targetId": "08ea-b413-87c3-a90a", "type": "selectionEntryGroup"}]
           }
         ],
-        "infoLinks": [{"name": "[Allegiance]", "id": "a8f8-497e-11c3-eca9", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"}],
+        "infoLinks": [
+          {"name": "[Allegiance]", "id": "a8f8-497e-11c3-eca9", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"},
+          {
+            "name": "Impact (X)",
+            "id": "33a5-65b0-a356-85a0",
+            "comment": "S",
+            "hidden": false,
+            "targetId": "6ead-c31c-ab09-2f8c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact (S)"}]
+          },
+          {
+            "name": "Line (X)",
+            "id": "b112-ef7b-48ab-3c7b",
+            "comment": "2",
+            "hidden": false,
+            "targetId": "1b5d-ceec-802a-c611",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Line (2)"}]
+          },
+          {
+            "name": "Mob Rule (X)",
+            "id": "ff03-a883-8f1f-c1bd",
+            "hidden": false,
+            "targetId": "41e9-2399-7994-ffab",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Mob Rule (CL)"}]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Shoota Nob",
@@ -762,7 +860,17 @@
             "targetId": "c4d4-e053-9564-540b",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Expendable (3)"}]
-          }
+          },
+          {"name": "[Allegiance]", "id": "4dad-9b74-5bc9-d076", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"},
+          {
+            "name": "Support Unit (X)",
+            "id": "4b91-6028-fcfc-0ab3",
+            "hidden": false,
+            "targetId": "313f-7ed6-3833-e97c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Support Unit (1)"}]
+          },
+          {"name": "Downtrodden", "id": "8950-b631-8650-c93f", "hidden": false, "targetId": "abec-898e-00ad-3a35", "type": "rule"}
         ],
         "selectionEntries": [
           {

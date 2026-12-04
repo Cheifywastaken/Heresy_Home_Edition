@@ -34,6 +34,12 @@
         "id": "41e9-2399-7994-ffab",
         "description": "**Orks in large numbers gain benefits to one of their Advanced Characteristics, but also have drawbacks to their Intelligence.**\n\n\nIf the total number of Models in a Unit with a variant of this Special Rule is 10 or more, then all Models with a variant of this Special Rule gains a positive modifier of +1 to any Characteristics that is the value of X. However, whenever receiving a benefit from this Special Rule, a Model also suffers a negative modifier of -1 to their Intelligence Characteristic. If the number of Models drops below 10, these modifiers no longer apply. ",
         "hidden": false
+      },
+      {
+        "name": "Downtrodden",
+        "id": "abec-898e-00ad-3a35",
+        "description": "**Downtrodden Units may not gain Prime Advantages.**\n\n\nA Unit that contains any Models with this Special Rule may not be taken in a Prime Slot and may never gain a Prime Advantage. In addition, a Unit that contains any Models with this Special Rule may not perform an Advanced Reaction, though may still perform other Reactions. Furthermore, a Unit that contains Models with this Special Rule cannot be joined by Models with the Command Sub-Type, but may still be joined by Models with the Specialist Sub-Type. \n\n",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
