@@ -347,7 +347,85 @@
           }
         ]
       },
-      {"name": "Kustom-shoota", "id": "22fb-ba12-8801-d752", "hidden": false, "import": true, "type": "upgrade"}
+      {
+        "name": "Kustom-shoota",
+        "id": "22fb-ba12-8801-d752",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "9952-889d-e723-e436",
+            "comment": "5+",
+            "hidden": false,
+            "targetId": "b094-0b64-eb57-aed6",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Breaching (5+)"}]
+          },
+          {
+            "name": "Heavy (X)",
+            "id": "4b5e-bedd-e455-4a8d",
+            "comment": "FP & RS",
+            "hidden": false,
+            "targetId": "bc30-3b33-2683-01a2",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Heavy (FP & RS)"}]
+          },
+          {
+            "name": "Suppressive (X)",
+            "id": "9541-21ab-92df-cd65",
+            "comment": "1",
+            "hidden": false,
+            "targetId": "001f-53f3-4d87-4b43",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Suppressive (1)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Kustom-shoota",
+            "id": "441c-71bc-a418-5c8d",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "18", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "3", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Breaching (5+), Heavy (FP & RS), Suppressive (1)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shoota",
+        "id": "9b05-0c06-f055-2a6e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Shoota",
+            "id": "e30d-b5df-b5b4-ce37",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "18", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "6", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Auto", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      }
     ],
     "sharedSelectionEntryGroups": [
       {
