@@ -698,7 +698,20 @@
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
             ],
-            "entryLinks": [{"name": "Shoota", "id": "1a6a-32cd-b051-ffbe", "hidden": false, "import": true, "targetId": "9b05-0c06-f055-2a6e", "type": "selectionEntry"}],
+            "entryLinks": [
+              {
+                "name": "Shoota",
+                "id": "1a6a-32cd-b051-ffbe",
+                "hidden": false,
+                "import": true,
+                "targetId": "9b05-0c06-f055-2a6e",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "3eb9-fe32-a0f4-1971", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b231-ea2d-8cfd-e4e5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
             "modifiers": [
               {
                 "field": "35a6-8872-0229-961c",
