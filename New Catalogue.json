@@ -219,6 +219,156 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Attack squig",
+        "id": "c7b4-df34-35ee-6734",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Attack squig",
+            "id": "80a7-bef4-3f7d-d6af",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {"name": "Summary", "$text": "Attack squigs grant a bonus when determining Outside Support in a Challenge. ", "typeId": "8e7d-a0ae-fd85-983c"},
+              {
+                "name": "Description",
+                "$text": "When calculating Outside Support during Step 3 of the Challenge Sub-Phase, a Model with an attack squig gains an additional +1 bonus. ",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kombi-shoota",
+        "id": "e7b1-0627-6f1e-8ea1",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Kombi-shoota",
+            "id": "a170-131f-c294-5a01",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "18", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "4", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "6", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Auto", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kombi-rokkit",
+        "id": "44f6-d034-6fff-2f12",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Combi", "id": "2501-731a-7fe5-8f76", "hidden": false, "targetId": "26a0-aaea-5b18-4de6", "type": "rule"},
+          {
+            "name": "Limited (X)",
+            "id": "f9c1-dd58-89b1-fa9a",
+            "comment": "2",
+            "hidden": false,
+            "targetId": "fe57-5bea-a3de-1e60",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Limited (2)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Rokkit launcha (Secondary)",
+            "id": "0e30-968a-d7fd-8148",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "8", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "3", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Limited (2), Combi", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          },
+          {
+            "name": "Shoota (Primary)",
+            "id": "885c-fa07-0def-08a2",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "18", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "6", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Auto", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kombi-skorcha",
+        "id": "9086-d5d0-db20-1ea3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Shoota (Primary)",
+            "id": "4250-29ff-465d-7c14",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "18", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "6", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Auto", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {"name": "Kustom-shoota", "id": "22fb-ba12-8801-d752", "hidden": false, "import": true, "type": "upgrade"}
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "name": "Ork Prime Benefits",
+        "id": "08ea-b413-87c3-a90a",
+        "hidden": false,
+        "constraints": [
+          {"id": "04f6-d735-8817-c4b4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+          {"id": "1e7a-bc38-15dd-b610", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "entryLinks": [
+          {
+            "name": "Common Prime Benefits",
+            "id": "aeac-960f-1e79-20a5",
+            "flatten": true,
+            "hidden": false,
+            "import": true,
+            "targetId": "93f7-d7db-d7f0-2146",
+            "type": "selectionEntryGroup"
+          }
+        ]
       }
     ]
   }
