@@ -822,7 +822,7 @@
             "type": "upgrade",
             "constraints": [
               {"id": "b239-2cd2-a8e7-d34f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "3dad-e413-9dcc-413f", "automatic": false, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}
+              {"id": "3dad-e413-9dcc-413f", "automatic": false, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "costs": [
               {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 6},
