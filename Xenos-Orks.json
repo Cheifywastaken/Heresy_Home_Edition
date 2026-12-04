@@ -65,7 +65,15 @@
               {"id": "dbdd-8e4a-ca94-9097", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
             ]
           },
-          {"name": "Ork Prime Benefits", "id": "7068-9f45-512d-9390", "hidden": false, "import": true, "targetId": "08ea-b413-87c3-a90a", "type": "selectionEntryGroup"}
+          {
+            "name": "Prime Unit",
+            "id": "d438-702f-538e-71a0",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [{"name": "Ork Prime Benefits", "id": "fd14-9ab3-85e4-6413", "hidden": false, "import": true, "targetId": "08ea-b413-87c3-a90a", "type": "selectionEntryGroup"}]
+          }
         ],
         "infoLinks": [
           {
@@ -305,6 +313,17 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "costs": [
+          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 110},
+          {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
+          {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
+          {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+          {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+          {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+          {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+          {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
+          {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
+        ],
         "entryLinks": [
           {
             "name": "High Command Detachment Choice",
@@ -313,6 +332,28 @@
             "import": true,
             "targetId": "969e-8b5b-1410-cfc6",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Prime Unit",
+            "id": "8f7c-58a3-f839-e5fb",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [{"name": "Ork Prime Benefits", "id": "875b-6766-16c1-9e99", "hidden": false, "import": true, "targetId": "08ea-b413-87c3-a90a", "type": "selectionEntryGroup"}]
+          },
+          {
+            "name": "Stikkbombs",
+            "id": "b69c-5e50-2630-707e",
+            "hidden": false,
+            "import": true,
+            "targetId": "01f8-188b-6fa5-4dc3",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "5b84-a3f0-87bb-e01a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "9cc1-a096-b8d7-af9d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
           }
         ],
         "selectionEntries": [
@@ -321,13 +362,13 @@
             "id": "e803-6cca-cbe3-bafc",
             "hidden": false,
             "import": true,
+            "sortIndex": 1,
             "type": "upgrade",
             "constraints": [
               {"id": "50c1-19a0-f499-4ec5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "c47b-b5a7-218b-cde6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "costs": [
-              {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 110},
               {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
               {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
               {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
@@ -336,10 +377,6 @@
               {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
-            ],
-            "entryLinks": [
-              {"name": "Stikkbombs", "id": "d50b-c8a8-1bd9-f01d", "hidden": false, "import": true, "targetId": "01f8-188b-6fa5-4dc3", "type": "selectionEntry"},
-              {"name": "Ork Prime Benefits", "id": "b5f7-9ebb-1350-fca3", "hidden": false, "import": true, "targetId": "08ea-b413-87c3-a90a", "type": "selectionEntryGroup"}
             ],
             "profiles": [
               {
