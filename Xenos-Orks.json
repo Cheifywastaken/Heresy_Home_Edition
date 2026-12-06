@@ -2140,6 +2140,183 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Trukk",
+        "id": "8ff9-2d35-2028-f70a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [
+          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 30},
+          {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
+          {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
+          {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+          {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+          {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+          {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+          {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
+          {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
+        ],
+        "infoLinks": [
+          {
+            "name": "Auto-Repair (X)",
+            "id": "1808-98b0-65fb-c5e6",
+            "hidden": false,
+            "targetId": "3973-ed50-1482-ff4a",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Auto-Repair (5+)"}]
+          },
+          {
+            "name": "Assault Vehicle",
+            "id": "7a77-627b-41a1-86c8",
+            "hidden": false,
+            "targetId": "150c-16e6-1212-9f75",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "3b1e-1d56-f236-7812", "childName": "'Ard Case", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+              }
+            ]
+          },
+          {"name": "Ramshackle", "id": "78a6-d97e-06c0-9489", "hidden": false, "targetId": "9077-8d8a-1a42-8b15", "type": "rule"}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Trukk Model",
+            "id": "de95-9a82-4818-4bfc",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "e83c-8005-9d47-6b65", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "10d5-ec4d-fe60-408f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Trukk Model",
+                "id": "7aff-2cdb-f1d8-a214",
+                "hidden": false,
+                "typeId": "2a80-eec8-a736-2fe3",
+                "typeName": "Vehicle",
+                "characteristics": [
+                  {"name": "Type", "$text": "Vehicle (Transport, Rapid)", "typeId": "827f-9ce2-2118-e134"},
+                  {"name": "M", "$text": "16", "typeId": "d624-72fe-0205-4443"},
+                  {"name": "BS", "$text": "2", "typeId": "a17e-8e7d-d21f-c138"},
+                  {"name": "Front Armour", "$text": "10", "typeId": "6536-e73d-4a74-c675"},
+                  {"name": "Side Armour", "$text": "10", "typeId": "f03a-18a7-8586-273d"},
+                  {"name": "Rear Armour", "$text": "10", "typeId": "ec84-1f5d-1bb3-6826"},
+                  {"name": "HP", "$text": "4", "typeId": "8735-4497-1f8a-4dda"},
+                  {"name": "Transport Capacity", "$text": "12", "typeId": "a82e-858c-9aa9-2b43"},
+                  {"name": "Access Points", "$text": "This Model has Access Points on all of its Facings", "typeId": "ffe7-e997-ea4e-6c2d"}
+                ],
+                "modifiers": [
+                  {
+                    "field": "6536-e73d-4a74-c675",
+                    "type": "set",
+                    "value": "11",
+                    "conditions": [{"childId": "3b1e-1d56-f236-7812", "childName": "'Ard Case", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                  },
+                  {
+                    "field": "name",
+                    "type": "set",
+                    "value": "'Ard Case Trukk",
+                    "conditions": [{"childId": "3b1e-1d56-f236-7812", "childName": "'Ard Case", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                  },
+                  {
+                    "field": "ffe7-e997-ea4e-6c2d",
+                    "type": "set",
+                    "value": "This Model has one Access Point on its Rear Facing.",
+                    "conditions": [{"childId": "3b1e-1d56-f236-7812", "childName": "'Ard Case", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "'Ard Case",
+                "id": "3b1e-1d56-f236-7812",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "costs": [
+                  {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5},
+                  {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
+                  {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
+                  {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+                  {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+                  {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+                  {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+                  {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
+                  {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "This Model must have one item from the Ork Pintle Weapons list selected for it.",
+                "id": "07d9-9149-627e-c6f1",
+                "hidden": false,
+                "sortIndex": 1,
+                "entryLinks": [
+                  {
+                    "name": "Ork Pintle Weapons",
+                    "id": "b542-ed37-dead-1054",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "7598-4009-830f-1cae",
+                    "type": "selectionEntryGroup",
+                    "constraints": [
+                      {"id": "5302-b957-41ab-a341", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "20ae-1584-a136-3a8e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "This Model may have any of the following options selected for it:",
+                "id": "80cf-6d41-2d83-b09c",
+                "hidden": false,
+                "sortIndex": 1,
+                "entryLinks": [
+                  {
+                    "name": "Assault gubbins",
+                    "id": "ab9f-9857-43fe-196a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "8464-a736-c7ba-b246",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "6214-5ea1-8bae-3744", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                  },
+                  {
+                    "name": "Reinforced ram",
+                    "id": "2528-0ac7-f0de-d198",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "459c-4bbf-32c6-6cf3",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "14fd-2fb9-9547-d513", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                  },
+                  {
+                    "name": "Grot riggers",
+                    "id": "ed6a-0e95-08c6-9212",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "61f7-1b97-3e07-9de9",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "0d15-91b5-0ba3-dc70", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -2153,6 +2330,7 @@
             "id": "dcb2-4cd1-4dcd-feeb",
             "hidden": false,
             "import": true,
+            "sortIndex": 1,
             "targetId": "8c39-e0d4-363d-b4b9",
             "type": "selectionEntry",
             "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],

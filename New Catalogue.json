@@ -46,6 +46,12 @@
         "id": "57ee-baa2-07d7-afc1",
         "description": "**An Unstable Weapon has a random Strength Characteristic and may increase the possibility of an Overload.**\n\n\nEach time a Weapon with this Special Rule is selected to make an Attack, but before any rolls to Hit, roll two Dice to determine the Ranged Strength characteristic for all Attacks made during the current Phase. If the Result of the Roll is 11 or more, the Weapon additionally gains the Overload (X) Special Rule, with the value of X equal to this variant of the Unstable (X) Special Rule. If the Weapon already has the Overload (X) Special Rule, it uses whichever value of X is highest",
         "hidden": false
+      },
+      {
+        "name": "Ramshackle",
+        "id": "9077-8d8a-1a42-8b15",
+        "description": "**Ramshackle Vehicles are easier to repair**\n\n\nWhenever a Model with this special rule is the Target Model of the Battlesmith (X) Special Rule, the Acting Model adds a modifier of +2 to the Intelligence Check to use the Battlesmith (X) Special Rule.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
