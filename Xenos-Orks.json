@@ -1382,7 +1382,8 @@
                         "import": true,
                         "sortIndex": 1,
                         "targetId": "e7b1-0627-6f1e-8ea1",
-                        "type": "selectionEntry"
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 0}]
                       },
                       {
                         "name": "Kombi-rokkit",
