@@ -2187,7 +2187,18 @@
                 "field": "hidden",
                 "type": "set",
                 "value": true,
-                "conditions": [{"childId": "3b1e-1d56-f236-7812", "childName": "'Ard Case", "field": "selections", "scope": "unit", "shared": true, "type": "atLeast", "value": 1}]
+                "conditions": [
+                  {
+                    "childId": "3b1e-1d56-f236-7812",
+                    "childName": "'Ard Case",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -2225,7 +2236,18 @@
                 "modifierGroups": [
                   {
                     "type": "and",
-                    "conditions": [{"childId": "3b1e-1d56-f236-7812", "childName": "'Ard Case", "field": "selections", "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
+                    "conditions": [
+                      {
+                        "childId": "3b1e-1d56-f236-7812",
+                        "childName": "'Ard Case",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
                     "modifiers": [
                       {"field": "ffe7-e997-ea4e-6c2d", "type": "set", "value": "This Model has one Access Point on its Rear Facing."},
                       {"field": "name", "type": "set", "value": "'Ard Case Trukk"},
