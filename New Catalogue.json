@@ -40,6 +40,12 @@
         "id": "abec-898e-00ad-3a35",
         "description": "**Downtrodden Units may not gain Prime Advantages.**\n\n\nA Unit that contains any Models with this Special Rule may not be taken in a Prime Slot and may never gain a Prime Advantage. In addition, a Unit that contains any Models with this Special Rule may not perform an Advanced Reaction, though may still perform other Reactions. Furthermore, a Unit that contains Models with this Special Rule cannot be joined by Models with the Command Sub-Type, but may still be joined by Models with the Specialist Sub-Type. \n\n",
         "hidden": false
+      },
+      {
+        "name": "Unstable (X)",
+        "id": "57ee-baa2-07d7-afc1",
+        "description": "**An Unstable Weapon has a random Strength Characteristic and may increase the possibility of an Overload.**\n\n\nEach time a Weapon with this Special Rule is selected to make an Attack, but before any rolls to Hit, roll two Dice to determine the Ranged Strength characteristic for all Attacks made during the current Phase. If the Result of the Roll is 11 or more, the Weapon additionally gains the Overload (X) Special Rule, with the value of X equal to this variant of the Unstable (X) Special Rule. If the Weapon already has the Overload (X) Special Rule, it uses whichever value of X is highest",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -626,6 +632,420 @@
                 "$text": "A Model equipped with a bosspole gains the Sergeant Sub-Type in addition to any other Sub-Types it already possesses, and increases the Base Value of its Leadership characteristic by +1. ",
                 "typeId": "9944-2f6d-d61b-03b5"
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kannon",
+        "id": "c1af-9f60-e464-67f4",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy (X)",
+            "id": "c646-ba8e-50d6-6324",
+            "hidden": false,
+            "targetId": "bc30-3b33-2683-01a2",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Heavy (RS) (Frag)"}]
+          },
+          {
+            "name": "Heavy (X)",
+            "id": "baa6-7c65-b268-f692",
+            "hidden": false,
+            "targetId": "bc30-3b33-2683-01a2",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Heavy (D) (Shell)"}]
+          },
+          {
+            "name": "Blast (X)",
+            "id": "cb6a-1bb9-c860-64f3",
+            "hidden": false,
+            "targetId": "8687-05f8-7034-412c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Blast (3\") (Frag)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Kannon (Frag)",
+            "id": "d431-317f-394a-310b",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "36", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "4", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "6", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Heavy (RS), Blast (3\")", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Missile", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          },
+          {
+            "name": "Kannon (Shell)",
+            "id": "98e0-25bf-f9cf-42fb",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "36", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "8", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "3", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Heavy (D)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Missile", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lobba",
+        "id": "5dfe-b3fc-77a7-f072",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Ordnance (X)",
+            "id": "a464-04ca-bf2d-b7ee",
+            "hidden": false,
+            "targetId": "b6b3-909a-b78a-3dbf",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Ordnance (R)"}]
+          },
+          {
+            "name": "Blast (X)",
+            "id": "0a0e-db22-ad24-8c4f",
+            "hidden": false,
+            "targetId": "8687-05f8-7034-412c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Blast (3\")"}]
+          },
+          {
+            "name": "Barrage (X)",
+            "id": "e67a-814a-f00f-fa30",
+            "hidden": false,
+            "targetId": "85f5-3a91-69f4-c3b7",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Barrage (1)"}]
+          },
+          {
+            "name": "Stun (X)",
+            "id": "b458-8b40-f954-0520",
+            "hidden": false,
+            "targetId": "c7c1-bbc9-f852-6f71",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Stun (0)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Lobba",
+            "id": "47b9-8373-1934-f4f3",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "36", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "5", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Ordnance (R), Blast (3\"), Barrage (1), Stun (0)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zzap gun",
+        "id": "cce9-043e-03d9-d1ef",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Armourbane", "id": "e80f-1d49-f61f-4f21", "hidden": false, "targetId": "36ee-4c54-bced-a696", "type": "rule"},
+          {
+            "name": "Heavy (X)",
+            "id": "54ca-65d4-493f-ba40",
+            "hidden": false,
+            "targetId": "bc30-3b33-2683-01a2",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Heavy (D)"}]
+          },
+          {
+            "name": "Overload (X)",
+            "id": "eaf1-075b-8e5e-dc8b",
+            "hidden": false,
+            "targetId": "1d3a-d1e2-871a-63ae",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Overload (1)"}]
+          },
+          {
+            "name": "Shock (X)",
+            "id": "3c71-cdd1-32a7-634e",
+            "hidden": false,
+            "targetId": "c6fd-28d0-3f80-672c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Shock (Suppressed)"}]
+          },
+          {
+            "name": "Shred (X)",
+            "id": "2d05-d2c4-b290-26e3",
+            "hidden": false,
+            "targetId": "d01e-f96b-b5c1-8fb1",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Shred (6+)"}]
+          },
+          {
+            "name": "Unstable (X)",
+            "id": "1324-a571-9d56-1dca",
+            "hidden": false,
+            "targetId": "57ee-baa2-07d7-afc1",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Unstable (2)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Zzap gun",
+            "id": "b82c-461d-d907-25be",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "36", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "2D6", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "2", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Armourbane, Heavy (D), Overload (1), Shock (Suppressed), Shred (6+), Unstable (2)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Arc, Las", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Big shoota",
+        "id": "8c39-e0d4-363d-b4b9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Big shoota",
+            "id": "a804-e246-f0d5-696b",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "36", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "3", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "5", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Auto", "typeId": "1247-79d2-6cc1-8a03"}
+            ],
+            "modifiers": [{"field": "hidden", "type": "set", "value": true}]
+          }
+        ]
+      },
+      {
+        "name": "Rokkit launcha",
+        "id": "709d-1385-5dc8-31d4",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Rokkit launcha",
+            "id": "240b-d048-6b1f-f922",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "8", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "3", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Missile", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deff rolla",
+        "id": "da49-a72a-61b9-eac9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Deff rolla",
+            "id": "fc16-7394-ca7c-1d83",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {"name": "Summary", "$text": "**A Vehicle with a deff rolla inflicts more damage when it moves through enemy Units.**", "typeId": "8e7d-a0ae-fd85-983c"},
+              {
+                "name": "Description",
+                "$text": "When a Model with a deff rolla and the Vehicle Type moves through an enemy Unit, the Strength of Hits inflicted is increased from 6 to 10 and the AP increased from ‘-’ to 5. ",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Reinforced ram",
+        "id": "459c-4bbf-32c6-6cf3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Reinforced ram",
+            "id": "e689-af85-80fb-0702",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {"name": "Summary", "$text": "**Reinforced rams allow Models to ignore the Movement penalties of Difficult Terrain.**", "typeId": "8e7d-a0ae-fd85-983c"},
+              {
+                "name": "Description",
+                "$text": "If the Controlling Player chooses for a Model with a reinforced ram to enter any area of Difficult Terrain, the Unit does not apply a modifier to its movement during that Phase.",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Assault gubbins",
+        "id": "8464-a736-c7ba-b246",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Assault gubbins",
+            "id": "0c59-1402-934a-191c",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {"name": "Summary", "$text": "**Assault gubbins allow models to make additional Volley Attacks.**", "typeId": "8e7d-a0ae-fd85-983c"},
+              {
+                "name": "Description",
+                "$text": "When it is the Target Unit for a Charge, a Model with assault gubbins may make Volley Attacks during Step 4 of the Charge Procedure.\n\n\nIn addition, if a Model with assault gubbins has the Transport sub-type, whenever a Unit has Disembarked from the Model and has a Charge declared for it in the Charge Sub-Phase of the same Player Turn, the Model with assault gubbins may also make Volley Attacks during Step 4 of the Charge Procedure using the above profile in addition to any Volley Attacks made by the Charging Unit. ",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
+            ]
+          },
+          {
+            "name": "Assault gubbins",
+            "id": "c952-31ef-f9dd-f294",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "6", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "3", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "6", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "6", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "2", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Assault", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grot riggers",
+        "id": "61f7-1b97-3e07-9de9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Auto-Repair (X)",
+            "id": "6850-3228-ac57-0918",
+            "hidden": false,
+            "targetId": "3973-ed50-1482-ff4a",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Auto-Repair (4+)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Grot riggers",
+            "id": "7c41-fe31-97ef-92f1",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {"name": "Summary", "$text": "**Grot riggers can help repair Vehicles.**", "typeId": "8e7d-a0ae-fd85-983c"},
+              {"name": "Description", "$text": "A Model with grot riggers gains the Auto-repair (4+) Special Rule.", "typeId": "9944-2f6d-d61b-03b5"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Killkannon",
+        "id": "a700-9e52-8eba-8fa4",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy (X)",
+            "id": "1785-f63f-d85c-057d",
+            "hidden": false,
+            "targetId": "bc30-3b33-2683-01a2",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Heavy (AP)"}]
+          },
+          {
+            "name": "Blast (X)",
+            "id": "78c1-dc52-5a7b-9f94",
+            "hidden": false,
+            "targetId": "8687-05f8-7034-412c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Blast (3\")"}]
+          },
+          {
+            "name": "Pinning (X)",
+            "id": "2889-c2e4-2392-35e2",
+            "hidden": false,
+            "targetId": "88b6-6493-e4d7-1805",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Pinning (1)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Killkannon",
+            "id": "2f84-cbe2-6a42-3dd1",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "7", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "2", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Heavy (AP), Blast (3\"), Pinning (1)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Auto", "typeId": "1247-79d2-6cc1-8a03"}
             ]
           }
         ]
