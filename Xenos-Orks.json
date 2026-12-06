@@ -2193,7 +2193,7 @@
                     "childName": "'Ard Case",
                     "field": "selections",
                     "includeChildSelections": true,
-                    "scope": "unit",
+                    "scope": "parent",
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
@@ -2242,7 +2242,7 @@
                         "childName": "'Ard Case",
                         "field": "selections",
                         "includeChildSelections": true,
-                        "scope": "unit",
+                        "scope": "parent",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
