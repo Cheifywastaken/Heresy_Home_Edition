@@ -59,6 +59,15 @@
         "targetId": "302d-831d-de83-a2ab",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Command", "id": "8923-793a-5e61-d0d9", "hidden": false, "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
+      },
+      {
+        "name": "Meganobz Mob",
+        "id": "1688-e019-b3df-0245",
+        "hidden": false,
+        "import": true,
+        "targetId": "3d31-47ee-1fed-4b11",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Heavy Assault", "id": "18a6-a5d5-cf77-a912", "hidden": false, "primary": true, "targetId": "3235-bd79-e9b1-60fa"}]
       }
     ],
     "sharedSelectionEntries": [
