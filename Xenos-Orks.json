@@ -2187,17 +2187,7 @@
                 "field": "hidden",
                 "type": "set",
                 "value": true,
-                "conditions": [
-                  {
-                    "childId": "3b1e-1d56-f236-7812",
-                    "childName": "'Ard Case",
-                    "field": "selections",
-                    "scope": "8b54-8033-5d75-8cb4",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                "conditions": [{"childId": "3b1e-1d56-f236-7812", "childName": "'Ard Case", "field": "selections", "scope": "unit", "shared": true, "type": "atLeast", "value": 1}]
               }
             ]
           },
@@ -2232,53 +2222,14 @@
                   {"name": "Transport Capacity", "$text": "12", "typeId": "a82e-858c-9aa9-2b43"},
                   {"name": "Access Points", "$text": "This Model has Access Points on all of its Facings", "typeId": "ffe7-e997-ea4e-6c2d"}
                 ],
-                "modifiers": [
+                "modifierGroups": [
                   {
-                    "field": "6536-e73d-4a74-c675",
-                    "type": "set",
-                    "value": "11",
-                    "conditions": [
-                      {
-                        "childId": "3b1e-1d56-f236-7812",
-                        "childName": "'Ard Case",
-                        "field": "selections",
-                        "scope": "8ff9-2d35-2028-f70a",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "field": "name",
-                    "type": "set",
-                    "value": "'Ard Case Trukk",
-                    "conditions": [
-                      {
-                        "childId": "3b1e-1d56-f236-7812",
-                        "childName": "'Ard Case",
-                        "field": "selections",
-                        "scope": "8ff9-2d35-2028-f70a",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "field": "ffe7-e997-ea4e-6c2d",
-                    "type": "set",
-                    "value": "This Model has one Access Point on its Rear Facing.",
-                    "conditions": [
-                      {
-                        "childId": "3b1e-1d56-f236-7812",
-                        "childName": "'Ard Case",
-                        "field": "selections",
-                        "scope": "8ff9-2d35-2028-f70a",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
+                    "type": "and",
+                    "conditions": [{"childId": "3b1e-1d56-f236-7812", "childName": "'Ard Case", "field": "selections", "scope": "unit", "shared": true, "type": "atLeast", "value": 1}],
+                    "modifiers": [
+                      {"field": "ffe7-e997-ea4e-6c2d", "type": "set", "value": "This Model has one Access Point on its Rear Facing."},
+                      {"field": "name", "type": "set", "value": "'Ard Case Trukk"},
+                      {"field": "6536-e73d-4a74-c675", "type": "set", "value": "11"}
                     ]
                   }
                 ]
