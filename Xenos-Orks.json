@@ -1526,7 +1526,20 @@
           {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
           {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
         ],
-        "entryLinks": [{"name": "Stikkbombs", "id": "a443-2989-2301-aa6d", "hidden": false, "import": true, "targetId": "01f8-188b-6fa5-4dc3", "type": "selectionEntry"}],
+        "entryLinks": [
+          {
+            "name": "Stikkbombs",
+            "id": "a443-2989-2301-aa6d",
+            "hidden": false,
+            "import": true,
+            "targetId": "01f8-188b-6fa5-4dc3",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "881c-af99-0d21-6e0c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "10bd-0263-d368-f460", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
         "infoLinks": [
           {
             "name": "Bulky (X)",
@@ -1620,13 +1633,13 @@
                 "field": "c2bc-adff-efff-52b7",
                 "type": "decrement",
                 "value": 1,
-                "conditions": [{"childId": "4417-e272-6142-4b91", "childName": "Drillboss", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}]
+                "conditions": [{"childId": "4417-e272-6142-4b91", "childName": "Drillboss", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
               },
               {
                 "field": "25f2-a9ad-7675-5aa3",
                 "type": "decrement",
                 "value": 1,
-                "conditions": [{"childId": "4417-e272-6142-4b91", "childName": "Drillboss", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}]
+                "conditions": [{"childId": "4417-e272-6142-4b91", "childName": "Drillboss", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
               }
             ],
             "profiles": [
@@ -1764,6 +1777,10 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [
+              {"id": "a611-b685-fe59-9d77", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "5298-c40a-c7d2-87f7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
             "infoLinks": [
               {
                 "name": "Fast (X)",
