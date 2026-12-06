@@ -491,6 +491,48 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Waaagh! Banner",
+        "id": "ddd6-e8fd-5472-454c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (X)",
+            "id": "e3f9-d30f-c501-883e",
+            "hidden": false,
+            "targetId": "0ebc-0c92-2209-6393",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Fear (1) Waaagh! Banner"}]
+          },
+          {
+            "name": "Impact (X)",
+            "id": "bdab-e6a0-c937-d642",
+            "hidden": false,
+            "targetId": "6ead-c31c-ab09-2f8c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact (WS) Waaagh! Banner"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Waaagh! Banner",
+            "id": "ffc6-d17a-5810-0871",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {"name": "Summary", "$text": "A Waaagh! banner grants benefits in Charges and Challenges. ", "typeId": "8e7d-a0ae-fd85-983c"},
+              {
+                "name": "Description",
+                "$text": "All Models in a Unit with a Waaagh! banner gain the Fear (1) and Impact (WS) Special Rules. In addition, a Model with a Waaagh! banner counts as an additional 6 Models for the purposes of Outside Support in a Challenge.",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [

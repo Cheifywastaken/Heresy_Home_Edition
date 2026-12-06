@@ -1069,6 +1069,47 @@
           {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
           {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
         ],
+        "entryLinks": [
+          {
+            "name": "Stikkbombs",
+            "id": "0771-e4e6-8edc-696d",
+            "hidden": false,
+            "import": true,
+            "targetId": "01f8-188b-6fa5-4dc3",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "98b3-d9fb-e22e-7eae", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "a24d-358a-58a7-67a7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Impact (X)",
+            "id": "fdeb-a58a-e126-454e",
+            "hidden": false,
+            "targetId": "6ead-c31c-ab09-2f8c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact (s)"}]
+          },
+          {"name": "Implacable Advance", "id": "a469-5ae0-1f5c-3cde", "hidden": false, "targetId": "3898-aafb-35e0-141b", "type": "rule"},
+          {
+            "name": "Mob Rule (X)",
+            "id": "276f-ef89-8fb5-d1ea",
+            "hidden": false,
+            "targetId": "41e9-2399-7994-ffab",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Mob Rule (LD)"}]
+          },
+          {
+            "name": "Officer of the Line (X)",
+            "id": "6365-121b-e82a-2b09",
+            "hidden": false,
+            "targetId": "7779-47c8-99a8-b935",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Officer of the Line (2)"}]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Bigboss model",
@@ -1079,6 +1120,31 @@
             "categoryLinks": [
               {"name": "Infantry Model Type", "id": "7c6b-9068-04a0-6344", "hidden": false, "primary": false, "targetId": "594d-fa82-13cb-a345"},
               {"name": "Command Model Sub-type", "id": "9170-3b4f-04ff-6521", "hidden": false, "primary": false, "targetId": "9871-cb62-5283-2216"}
+            ],
+            "constraints": [
+              {"id": "b300-d51f-72f3-907c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "cf84-2d68-ae02-a5e6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Attack squig",
+                "id": "0910-ef65-4301-d6bd",
+                "hidden": false,
+                "import": true,
+                "targetId": "c7b4-df34-35ee-6734",
+                "type": "selectionEntry",
+                "constraints": [{"id": "a710-7904-fc3f-8f47", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+              },
+              {
+                "name": "Waaagh! Banner",
+                "id": "32cb-8694-5e87-fe5a",
+                "hidden": false,
+                "import": true,
+                "targetId": "ddd6-e8fd-5472-454c",
+                "type": "selectionEntry",
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 20}]
+              }
             ],
             "profiles": [
               {
@@ -1103,6 +1169,104 @@
                   {"name": "IN", "$text": "6", "typeId": "29c5-925d-5b1d-1e77"},
                   {"name": "SAV", "$text": "3+", "typeId": "03bd-4ecb-351d-143b"},
                   {"name": "INV", "$text": "5+", "typeId": "a951-a772-7ce0-0b64"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Options",
+                "id": "69ef-555f-146b-5ad6",
+                "comment": "may exchange slugga/choppa for",
+                "hidden": false,
+                "sortIndex": 1,
+                "selectionEntryGroups": [
+                  {
+                    "name": "May exchange Slugga for",
+                    "id": "b99a-5671-2fae-7d41",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "f681-58db-e310-da1a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "8e3f-b766-9618-54df", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Slugga", "id": "bc34-75d4-1807-63c4", "hidden": false, "import": true, "sortIndex": 1, "targetId": "8768-7448-0127-7f69", "type": "selectionEntry"},
+                      {
+                        "name": "Kombi-rokkit",
+                        "id": "f230-bd86-81fe-4332",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "44f6-d034-6fff-2f12",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                      },
+                      {
+                        "name": "Kombi-shoota",
+                        "id": "dd9e-1fa6-1b34-f28c",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e7b1-0627-6f1e-8ea1",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 2}]
+                      },
+                      {
+                        "name": "Kombi-skorcha",
+                        "id": "eb9d-6fba-025d-9a64",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "9086-d5d0-db20-1ea3",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                      },
+                      {
+                        "name": "Kustom-shoota",
+                        "id": "7275-e041-0b25-642c",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "22fb-ba12-8801-d752",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "May exchange Choppa for",
+                    "id": "1ee5-bb5a-fbc7-6dd4",
+                    "hidden": false,
+                    "constraints": [
+                      {"id": "fe46-6947-9993-a1b1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "9d80-d99c-00eb-fd8a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "entryLinks": [
+                      {"name": "Choppa", "id": "2bb8-3bcd-b7b6-61ef", "hidden": false, "import": true, "sortIndex": 1, "targetId": "f69b-a644-93df-d526", "type": "selectionEntry"},
+                      {
+                        "name": "Big choppa",
+                        "id": "7347-566c-adda-0549",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e00c-a21f-04f2-caa2",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                      },
+                      {
+                        "name": "Power axe",
+                        "id": "931b-c500-bf7b-b5a7",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "4861-b77a-620c-f0d6",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                      },
+                      {
+                        "name": "Power Klaw",
+                        "id": "50f9-73f6-71e6-fb41",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "8339-5261-c2e1-7f7e",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 20}]
+                      }
+                    ]
+                  }
                 ]
               }
             ]
