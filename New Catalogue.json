@@ -857,8 +857,7 @@
               {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
               {"name": "Special Rules", "$text": "", "typeId": "5aad-137a-8ee2-63fd"},
               {"name": "Traits", "$text": "Auto", "typeId": "1247-79d2-6cc1-8a03"}
-            ],
-            "modifiers": [{"field": "hidden", "type": "set", "value": true}]
+            ]
           }
         ]
       },
