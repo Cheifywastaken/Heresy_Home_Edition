@@ -1373,10 +1373,7 @@
                     "id": "f442-2ea9-9fde-a94d",
                     "hidden": false,
                     "sortIndex": 1,
-                    "constraints": [
-                      {"id": "17f5-cf45-7694-a20f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "f9b5-1fa2-ebd3-3a1b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
+                    "constraints": [{"id": "f9b5-1fa2-ebd3-3a1b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
                       {
                         "name": "Kombi-shoota",
@@ -1410,14 +1407,6 @@
                     "modifiers": [
                       {
                         "field": "f9b5-1fa2-ebd3-3a1b",
-                        "type": "decrement",
-                        "value": 1,
-                        "conditions": [
-                          {"childId": "2313-cf8c-6888-47f5", "childName": "Pair of killsaws", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}
-                        ]
-                      },
-                      {
-                        "field": "17f5-cf45-7694-a20f",
                         "type": "decrement",
                         "value": 1,
                         "conditions": [
