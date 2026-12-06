@@ -50,6 +50,15 @@
         "targetId": "8af0-675e-76d7-e750",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Troops", "id": "ec00-4ba6-1d93-af43", "hidden": false, "primary": true, "targetId": "88e6-d373-4152-0dd8"}]
+      },
+      {
+        "name": "Bigboss",
+        "id": "039a-8f9b-11fa-259a",
+        "hidden": false,
+        "import": true,
+        "targetId": "302d-831d-de83-a2ab",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Command", "id": "8923-793a-5e61-d0d9", "hidden": false, "primary": true, "targetId": "6dbf-654a-f06f-2d69"}]
       }
     ],
     "sharedSelectionEntries": [
