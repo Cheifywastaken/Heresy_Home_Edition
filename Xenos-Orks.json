@@ -1381,10 +1381,7 @@
                     "import": true,
                     "targetId": "45d8-77f8-1172-6ada",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {"id": "0587-549b-8bc0-1e84", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "1a5a-b32c-25fc-5a12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ]
+                    "constraints": [{"id": "1a5a-b32c-25fc-5a12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
                   }
                 ],
                 "selectionEntryGroups": [
