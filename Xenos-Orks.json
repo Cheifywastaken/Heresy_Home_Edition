@@ -95,6 +95,15 @@
         "targetId": "3076-b8e7-84ff-3549",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Heavy Transport", "id": "d78d-7165-aaf5-fb99", "hidden": false, "primary": true, "targetId": "52d0-8b78-439e-18e5"}]
+      },
+      {
+        "name": "Trukk",
+        "id": "8b54-8033-5d75-8cb4",
+        "hidden": false,
+        "import": true,
+        "targetId": "8ff9-2d35-2028-f70a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Transport", "id": "df30-620e-6a7a-ba1b", "hidden": false, "primary": true, "targetId": "d162-4711-5d60-0a48"}]
       }
     ],
     "sharedSelectionEntries": [
