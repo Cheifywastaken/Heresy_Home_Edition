@@ -1321,6 +1321,17 @@
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
             ],
+            "entryLinks": [
+              {
+                "name": "Bosspole",
+                "id": "6fe0-c0c3-969e-7aa3",
+                "hidden": false,
+                "import": true,
+                "targetId": "45d8-77f8-1172-6ada",
+                "type": "selectionEntry",
+                "constraints": [{"id": "1a5a-b32c-25fc-5a12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              }
+            ],
             "profiles": [
               {
                 "name": "Meganob",
@@ -1350,7 +1361,7 @@
                     "field": "02ad-ebe6-86e7-9fd6",
                     "type": "increment",
                     "value": 1,
-                    "conditions": [{"childId": "6fe0-c0c3-969e-7aa3", "childName": "Bosspole", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [{"childId": "45d8-77f8-1172-6ada", "childName": "Bosspole", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ]
               }
@@ -1360,6 +1371,7 @@
                 "name": "Options",
                 "id": "3957-6b02-a999-e53d",
                 "hidden": false,
+                "sortIndex": 1,
                 "constraints": [
                   {"id": "0f1e-05e0-833b-4701", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "1ff1-804a-744b-fd9b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -1373,15 +1385,6 @@
                     "targetId": "2313-cf8c-6888-47f5",
                     "type": "selectionEntry",
                     "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
-                  },
-                  {
-                    "name": "Bosspole",
-                    "id": "6fe0-c0c3-969e-7aa3",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "45d8-77f8-1172-6ada",
-                    "type": "selectionEntry",
-                    "constraints": [{"id": "1a5a-b32c-25fc-5a12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
                   }
                 ],
                 "selectionEntryGroups": [
