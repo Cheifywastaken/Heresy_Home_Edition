@@ -1374,7 +1374,18 @@
                     "type": "selectionEntry",
                     "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
                   },
-                  {"name": "Bosspole", "id": "6fe0-c0c3-969e-7aa3", "hidden": false, "import": true, "targetId": "45d8-77f8-1172-6ada", "type": "selectionEntry"}
+                  {
+                    "name": "Bosspole",
+                    "id": "6fe0-c0c3-969e-7aa3",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "45d8-77f8-1172-6ada",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "0587-549b-8bc0-1e84", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "1a5a-b32c-25fc-5a12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ]
+                  }
                 ],
                 "selectionEntryGroups": [
                   {
