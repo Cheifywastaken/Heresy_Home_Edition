@@ -141,7 +141,7 @@
         ]
       },
       {
-        "name": "Power Klaw",
+        "name": "Power klaw",
         "id": "8339-5261-c2e1-7f7e",
         "hidden": false,
         "import": true,
@@ -334,6 +334,26 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "infoLinks": [
+          {"name": "Combi", "id": "c03f-2b03-a804-67db", "hidden": false, "targetId": "26a0-aaea-5b18-4de6", "type": "rule"},
+          {"name": "Template", "id": "d667-ed73-28d2-71ed", "hidden": false, "targetId": "7df2-9e88-3285-cf6a", "type": "rule"},
+          {
+            "name": "Panic (X)",
+            "id": "e2e9-d79a-7799-45fa",
+            "hidden": false,
+            "targetId": "82a7-f471-3fda-6ca1",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Panic (1)"}]
+          },
+          {
+            "name": "Limited (X)",
+            "id": "1f8c-a32f-081f-0e6f",
+            "hidden": false,
+            "targetId": "fe57-5bea-a3de-1e60",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Limited (1)"}]
+          }
+        ],
         "profiles": [
           {
             "name": "Shoota (Primary)",
@@ -349,6 +369,22 @@
               {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
               {"name": "Special Rules", "$text": "Combi", "typeId": "5aad-137a-8ee2-63fd"},
               {"name": "Traits", "$text": "Auto", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          },
+          {
+            "name": "Skorcha (Secondary)",
+            "id": "d070-0fde-b555-308c",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "Template", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "5", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Template, Panic (1), Limited (1), Combi", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
             ]
           }
         ]
@@ -530,6 +566,42 @@
                 "$text": "All Models in a Unit with a Waaagh! banner gain the Fear (1) and Impact (WS) Special Rules. In addition, a Model with a Waaagh! banner counts as an additional 6 Models for the purposes of Outside Support in a Challenge.",
                 "typeId": "9944-2f6d-d61b-03b5"
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pair of killsaws",
+        "id": "2313-cf8c-6888-47f5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Armourbane", "id": "46da-bd5c-43db-9861", "hidden": false, "targetId": "36ee-4c54-bced-a696", "type": "rule"},
+          {
+            "name": "Shred (X)",
+            "id": "6ce8-5dbc-b14c-fadd",
+            "hidden": false,
+            "targetId": "d01e-f96b-b5c1-8fb1",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Shred (5+)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Pair of killsaws",
+            "id": "f163-27bb-9ba2-c093",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "IM", "$text": "-3", "typeId": "6eec-4093-f946-1014"},
+              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
+              {"name": "SM", "$text": "+3", "typeId": "4505-de6f-d4ae-6280"},
+              {"name": "AP", "$text": "2", "typeId": "a014-126b-3b7b-27e8"},
+              {"name": "D", "$text": "3", "typeId": "6a9d-4feb-065a-33e7"},
+              {"name": "Special Rules", "$text": "Armourbane, Shred (5+)", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Traits", "$text": "", "typeId": "76e3-c188-bc65-3467"}
             ]
           }
         ]
