@@ -2353,7 +2353,7 @@
             "id": "dcb2-4cd1-4dcd-feeb",
             "hidden": false,
             "import": true,
-            "sortIndex": 1,
+            "sortIndex": 0,
             "targetId": "8c39-e0d4-363d-b4b9",
             "type": "selectionEntry",
             "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
