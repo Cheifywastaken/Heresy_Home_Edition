@@ -2251,6 +2251,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "constraints": [{"id": "0f77-1128-4010-4de9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "costs": [
                   {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5},
                   {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
@@ -2289,7 +2290,7 @@
                 "name": "This Model may have any of the following options selected for it:",
                 "id": "80cf-6d41-2d83-b09c",
                 "hidden": false,
-                "sortIndex": 1,
+                "sortIndex": 2,
                 "entryLinks": [
                   {
                     "name": "Assault gubbins",
