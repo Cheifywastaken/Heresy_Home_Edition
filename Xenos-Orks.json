@@ -1396,7 +1396,8 @@
                 "import": true,
                 "targetId": "45d8-77f8-1172-6ada",
                 "type": "selectionEntry",
-                "constraints": [{"id": "1a5a-b32c-25fc-5a12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                "constraints": [{"id": "1a5a-b32c-25fc-5a12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
               }
             ],
             "profiles": [
@@ -1589,8 +1590,30 @@
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
             ],
             "entryLinks": [
-              {"name": "Slugga", "id": "844b-3330-e4c1-bb21", "hidden": false, "import": true, "targetId": "8768-7448-0127-7f69", "type": "selectionEntry"},
-              {"name": "Choppa", "id": "7055-931c-bce5-c1a9", "hidden": false, "import": true, "targetId": "f69b-a644-93df-d526", "type": "selectionEntry"}
+              {
+                "name": "Slugga",
+                "id": "844b-3330-e4c1-bb21",
+                "hidden": false,
+                "import": true,
+                "targetId": "8768-7448-0127-7f69",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "d6a3-ccaa-97c6-7e2d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0d78-30b1-800a-60fb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Choppa",
+                "id": "7055-931c-bce5-c1a9",
+                "hidden": false,
+                "import": true,
+                "targetId": "f69b-a644-93df-d526",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "21b7-a1ff-67b7-85be", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "97d0-47a9-ca18-e8b8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
             ],
             "modifiers": [
               {
@@ -1652,7 +1675,20 @@
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
             ],
-            "entryLinks": [{"name": "Slugga", "id": "fb71-5add-1358-9728", "hidden": false, "import": true, "targetId": "8768-7448-0127-7f69", "type": "selectionEntry"}],
+            "entryLinks": [
+              {
+                "name": "Slugga",
+                "id": "fb71-5add-1358-9728",
+                "hidden": false,
+                "import": true,
+                "targetId": "8768-7448-0127-7f69",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "2ee8-5497-8800-431c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "2517-497e-944c-f123", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
             "profiles": [
               {
                 "name": "Drillboss",
@@ -1783,6 +1819,10 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [
+              {"id": "a6f5-f3d7-d715-ccca", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "0814-9542-fee3-d889", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
             "entryLinks": [
               {
                 "name": "Assault gubbins",
@@ -1791,7 +1831,8 @@
                 "import": true,
                 "targetId": "8464-a736-c7ba-b246",
                 "type": "selectionEntry",
-                "constraints": [{"id": "bd70-91bc-7322-87c3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                "constraints": [{"id": "bd70-91bc-7322-87c3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
               },
               {
                 "name": "Grot riggers",
@@ -1800,7 +1841,8 @@
                 "import": true,
                 "targetId": "61f7-1b97-3e07-9de9",
                 "type": "selectionEntry",
-                "constraints": [{"id": "0401-c6e0-7a30-0595", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                "constraints": [{"id": "0401-c6e0-7a30-0595", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
               }
             ],
             "profiles": [
@@ -1854,6 +1896,7 @@
                         "import": true,
                         "targetId": "c1af-9f60-e464-67f4",
                         "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}],
                         "modifiers": [{"field": "name", "type": "set", "value": "Turret mounted kannon"}]
                       },
                       {
@@ -1863,6 +1906,7 @@
                         "import": true,
                         "targetId": "cce9-043e-03d9-d1ef",
                         "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}],
                         "modifiers": [{"field": "name", "type": "set", "value": "Turret mounted zzap gun"}]
                       },
                       {
@@ -1872,6 +1916,7 @@
                         "import": true,
                         "targetId": "5dfe-b3fc-77a7-f072",
                         "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}],
                         "modifiers": [{"field": "name", "type": "set", "value": "Turret mounted lobba"}]
                       }
                     ]
@@ -1882,8 +1927,24 @@
                     "hidden": false,
                     "constraints": [{"id": "7a4c-dab3-5dec-11a4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
-                      {"name": "Reinforced ram", "id": "b852-c769-b38e-34ea", "hidden": false, "import": true, "targetId": "459c-4bbf-32c6-6cf3", "type": "selectionEntry"},
-                      {"name": "Deff rolla", "id": "4343-06ca-d0c0-30ff", "hidden": false, "import": true, "targetId": "da49-a72a-61b9-eac9", "type": "selectionEntry"}
+                      {
+                        "name": "Reinforced ram",
+                        "id": "b852-c769-b38e-34ea",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "459c-4bbf-32c6-6cf3",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                      },
+                      {
+                        "name": "Deff rolla",
+                        "id": "4343-06ca-d0c0-30ff",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "da49-a72a-61b9-eac9",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                      }
                     ]
                   }
                 ]
@@ -1916,6 +1977,10 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [
+              {"id": "5fa1-881c-8c8f-d52b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "20ab-2dda-e0ac-2325", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
             "entryLinks": [
               {
                 "name": "Assault gubbins",
@@ -1924,7 +1989,8 @@
                 "import": true,
                 "targetId": "8464-a736-c7ba-b246",
                 "type": "selectionEntry",
-                "constraints": [{"id": "4b09-0e42-671d-4720", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                "constraints": [{"id": "4b09-0e42-671d-4720", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
               },
               {
                 "name": "Grot riggers",
@@ -1933,7 +1999,8 @@
                 "import": true,
                 "targetId": "61f7-1b97-3e07-9de9",
                 "type": "selectionEntry",
-                "constraints": [{"id": "b8c6-1534-675c-a880", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                "constraints": [{"id": "b8c6-1534-675c-a880", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
               },
               {
                 "name": "Killkannon",
@@ -2000,6 +2067,7 @@
                         "import": true,
                         "targetId": "c1af-9f60-e464-67f4",
                         "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}],
                         "modifiers": [{"field": "name", "type": "set", "value": "Turret mounted kannon"}]
                       },
                       {
@@ -2009,6 +2077,7 @@
                         "import": true,
                         "targetId": "cce9-043e-03d9-d1ef",
                         "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}],
                         "modifiers": [{"field": "name", "type": "set", "value": "Turret mounted zzap gun"}]
                       },
                       {
@@ -2018,6 +2087,7 @@
                         "import": true,
                         "targetId": "5dfe-b3fc-77a7-f072",
                         "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}],
                         "modifiers": [{"field": "name", "type": "set", "value": "Turret mounted lobba"}]
                       }
                     ]
@@ -2028,8 +2098,24 @@
                     "hidden": false,
                     "constraints": [{"id": "e021-04d0-2fd2-8a95", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
-                      {"name": "Reinforced ram", "id": "a493-aca2-a4ec-d125", "hidden": false, "import": true, "targetId": "459c-4bbf-32c6-6cf3", "type": "selectionEntry"},
-                      {"name": "Deff rolla", "id": "b4b4-508d-7220-2914", "hidden": false, "import": true, "targetId": "da49-a72a-61b9-eac9", "type": "selectionEntry"}
+                      {
+                        "name": "Reinforced ram",
+                        "id": "a493-aca2-a4ec-d125",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "459c-4bbf-32c6-6cf3",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                      },
+                      {
+                        "name": "Deff rolla",
+                        "id": "b4b4-508d-7220-2914",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "da49-a72a-61b9-eac9",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                      }
                     ]
                   }
                 ]
