@@ -1311,7 +1311,7 @@
               {"id": "04d4-1b54-c3f9-8667", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9}
             ],
             "costs": [
-              {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 43},
+              {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 45},
               {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
               {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
               {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
