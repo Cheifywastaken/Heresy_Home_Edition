@@ -605,6 +605,30 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Bosspole",
+        "id": "45d8-77f8-1172-6ada",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Bosspole",
+            "id": "3164-2817-2f21-5a03",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {"name": "Summary", "$text": "**A Model with a bosspole has improved Leadership.**", "typeId": "8e7d-a0ae-fd85-983c"},
+              {
+                "name": "Description",
+                "$text": "A Model equipped with a bosspole gains the Sergeant Sub-Type in addition to any other Sub-Types it already possesses, and increases the Base Value of its Leadership characteristic by +1. ",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
