@@ -3011,7 +3011,7 @@
                         "id": "8a9f-80ac-cdc2-ed52",
                         "hidden": false,
                         "import": true,
-                        "sortIndex": 2,
+                        "sortIndex": 0,
                         "targetId": "f3de-cc2f-f7e9-a61a",
                         "type": "selectionEntry",
                         "constraints": [{"id": "bf11-9e79-0b0f-05ea", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
