@@ -2844,8 +2844,43 @@
           {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
         ],
         "entryLinks": [
-          {"name": "Stikkbombs", "id": "8705-302a-bd58-df69", "hidden": false, "import": true, "targetId": "01f8-188b-6fa5-4dc3", "type": "selectionEntry"},
-          {"name": "Tankbusta bombs", "id": "53a8-3086-7cf7-6a12", "hidden": false, "import": true, "targetId": "982c-d642-8c8d-b891", "type": "selectionEntry"}
+          {
+            "name": "Stikkbombs",
+            "id": "8705-302a-bd58-df69",
+            "hidden": false,
+            "import": true,
+            "targetId": "01f8-188b-6fa5-4dc3",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "0cb8-84a1-67d4-36cf", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "c239-dc02-4ddb-0300", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Tankbusta bombs",
+            "id": "53a8-3086-7cf7-6a12",
+            "hidden": false,
+            "import": true,
+            "targetId": "982c-d642-8c8d-b891",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "6c50-2c78-ac50-277f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "314e-f559-5cfa-22ba", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Bomb squig",
+            "id": "6776-4aa8-674b-60b4",
+            "hidden": false,
+            "import": true,
+            "targetId": "1649-b000-40b3-7834",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "d106-cb5f-3bd2-1d28", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 3},
+              {"id": "3126-2846-debb-6ab8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+          }
         ],
         "infoLinks": [
           {
@@ -2899,19 +2934,6 @@
                 "type": "selectionEntry",
                 "constraints": [{"id": "d607-78b1-445a-4b4a", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 1}],
                 "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 30}]
-              },
-              {
-                "name": "Bomb squig",
-                "id": "6776-4aa8-674b-60b4",
-                "hidden": false,
-                "import": true,
-                "targetId": "1649-b000-40b3-7834",
-                "type": "selectionEntry",
-                "constraints": [
-                  {"id": "d106-cb5f-3bd2-1d28", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 3},
-                  {"id": "3126-2846-debb-6ab8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                ],
-                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
               }
             ],
             "modifiers": [
@@ -2997,65 +3019,63 @@
                     "type": "selectionEntry",
                     "constraints": [{"id": "c807-a34d-0a0e-4c0b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
                   }
-                ],
-                "selectionEntryGroups": [
+                ]
+              },
+              {
+                "name": "1-5 may exchange rokkit launcha for:",
+                "id": "e155-ce2b-e76d-ba72",
+                "flatten": false,
+                "hidden": false,
+                "constraints": [{"id": "db86-6d74-55c2-bb1e", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                "entryLinks": [
                   {
-                    "name": "1-5 may exchange rokkit launcha for:",
-                    "id": "e155-ce2b-e76d-ba72",
-                    "flatten": false,
+                    "name": "Rokkit Pistol",
+                    "id": "8a9f-80ac-cdc2-ed52",
                     "hidden": false,
-                    "constraints": [{"id": "db86-6d74-55c2-bb1e", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
-                    "entryLinks": [
+                    "import": true,
+                    "sortIndex": 0,
+                    "targetId": "f3de-cc2f-f7e9-a61a",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "bf11-9e79-0b0f-05ea", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "modifiers": [{"field": "name", "type": "set", "value": "Two rokkit pistols"}]
+                  },
+                  {
+                    "name": "Kuncklebustas",
+                    "id": "f45e-23eb-8d9b-3c95",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "14d5-5a8b-2d15-bcb9",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "61a6-3fb0-b739-ff7d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                  },
+                  {
+                    "name": "Tankhammer",
+                    "id": "491a-b2d8-e7c9-3d82",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "54ce-b5f7-d923-acf3",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "19d4-58b1-c962-314d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "db86-6d74-55c2-bb1e",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
                       {
-                        "name": "Rokkit Pistol",
-                        "id": "8a9f-80ac-cdc2-ed52",
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 0,
-                        "targetId": "f3de-cc2f-f7e9-a61a",
-                        "type": "selectionEntry",
-                        "constraints": [{"id": "bf11-9e79-0b0f-05ea", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "modifiers": [{"field": "name", "type": "set", "value": "Two rokkit pistols"}]
-                      },
-                      {
-                        "name": "Kuncklebustas",
-                        "id": "f45e-23eb-8d9b-3c95",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "14d5-5a8b-2d15-bcb9",
-                        "type": "selectionEntry",
-                        "constraints": [{"id": "61a6-3fb0-b739-ff7d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
-                      },
-                      {
-                        "name": "Tankhammer",
-                        "id": "491a-b2d8-e7c9-3d82",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "54ce-b5f7-d923-acf3",
-                        "type": "selectionEntry",
-                        "constraints": [{"id": "19d4-58b1-c962-314d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "field": "db86-6d74-55c2-bb1e",
-                        "type": "increment",
-                        "value": 1,
-                        "repeats": [
-                          {
-                            "childId": "model",
-                            "childName": "model",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "repeats": 1,
-                            "roundUp": false,
-                            "scope": "unit",
-                            "shared": true,
-                            "value": 5
-                          }
-                        ]
+                        "childId": "model",
+                        "childName": "model",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "value": 5
                       }
                     ]
                   }
