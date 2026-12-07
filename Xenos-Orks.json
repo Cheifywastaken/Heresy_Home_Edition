@@ -131,6 +131,15 @@
         "targetId": "ee4a-3890-c639-ba89",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Support", "id": "9a9f-6ac9-e51f-5630", "hidden": false, "primary": true, "targetId": "345f-9ba6-9b02-ed5c"}]
+      },
+      {
+        "name": "Kommandos Mob",
+        "id": "5a91-efea-6ab2-8006",
+        "hidden": false,
+        "import": true,
+        "targetId": "c70e-7b5e-d74e-d414",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Recon", "id": "966a-91f4-2963-af67", "hidden": false, "primary": true, "targetId": "2b65-a3f2-620a-dc58"}]
       }
     ],
     "sharedSelectionEntries": [
@@ -3226,6 +3235,17 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "costs": [
+          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10},
+          {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
+          {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
+          {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+          {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+          {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+          {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+          {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
+          {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
+        ],
         "selectionEntries": [
           {
             "name": "Kommando",
@@ -3233,6 +3253,21 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [
+              {"id": "d1df-8e8b-7d96-21a4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 5},
+              {"id": "5883-5470-1bf5-788f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 20}
+            ],
+            "costs": [
+              {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10},
+              {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
+              {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
+              {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+              {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+              {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+              {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+              {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
+              {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
+            ],
             "profiles": [
               {
                 "name": "Kommando",
@@ -3262,9 +3297,169 @@
             "selectionEntryGroups": [
               {
                 "name": "Wargear:",
-                "id": "0480-1f45-3821-a7c1",
+                "id": "41ab-e405-d2c3-f786",
                 "hidden": false,
-                "selectionEntries": [{"name": "New Entry", "id": "e028-94b9-adae-7cf6", "hidden": false, "import": true, "type": "upgrade"}]
+                "constraints": [
+                  {"id": "de99-5229-8434-9bda", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0cfa-ab55-cc37-ee88", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Shoota", "id": "0399-438e-e3fc-ad81", "hidden": false, "import": true, "targetId": "9b05-0c06-f055-2a6e", "type": "selectionEntry"},
+                  {"name": "Paired choppas", "id": "0600-3a9b-77e0-57dc", "hidden": false, "import": true, "targetId": "7c43-ec33-828a-1105", "type": "selectionEntry"}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Slugga and choppa",
+                    "id": "a498-6591-d349-46ee",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Slugga",
+                        "id": "82b6-3278-5598-b6ee",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "8768-7448-0127-7f69",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "fcae-f54f-9c35-17dd", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "f143-ccb3-d291-d32b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Choppa",
+                        "id": "1c14-d6f7-c6d3-8a0f",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "f69b-a644-93df-d526",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "3b0a-daf7-7fa4-8c0c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "5b6f-f1d9-94fa-d8fa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "1-5 may exchange slugga/choppa for:",
+                    "id": "1acd-9ca9-0222-62c2",
+                    "flatten": false,
+                    "hidden": false,
+                    "constraints": [{"id": "44a9-6191-5009-e0d1", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "entryLinks": [
+                      {"name": "Rokkit launcha", "id": "ec4f-0f90-5adc-6ac7", "hidden": false, "import": true, "targetId": "709d-1385-5dc8-31d4", "type": "selectionEntry"},
+                      {"name": "Burna", "id": "0609-2aca-1510-d5d3", "hidden": false, "import": true, "targetId": "c328-4b57-f203-2be3", "type": "selectionEntry"},
+                      {"name": "Big shoota", "id": "5cf8-5496-9aea-2a7c", "hidden": false, "import": true, "targetId": "8c39-e0d4-363d-b4b9", "type": "selectionEntry"},
+                      {"name": "Kombi-shoota", "id": "6882-254f-41d8-b7c1", "hidden": false, "import": true, "targetId": "e7b1-0627-6f1e-8ea1", "type": "selectionEntry"}
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "44a9-6191-5009-e0d1",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "model",
+                            "childName": "model",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 5
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Kommando Nob",
+            "id": "b3f1-0997-377d-f3ed",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [
+              {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 20},
+              {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
+              {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
+              {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+              {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+              {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+              {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+              {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
+              {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
+            ],
+            "entryLinks": [
+              {
+                "name": "Slugga",
+                "id": "3e24-1e95-816a-046f",
+                "hidden": false,
+                "import": true,
+                "targetId": "8768-7448-0127-7f69",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "a6b6-3bb2-cdad-10ad", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7b07-66f3-848f-54b6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "any", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "lessThan", "value": 10}]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "May exchange choppa with 1 of the following",
+                "id": "623c-7945-29ac-4d48",
+                "hidden": false,
+                "constraints": [
+                  {"id": "ffe3-f36c-3d6b-dac3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "00f4-606e-2e37-9d59", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Choppa", "id": "12f3-3c62-875d-d1a1", "hidden": false, "import": true, "sortIndex": 1, "targetId": "f69b-a644-93df-d526", "type": "selectionEntry"},
+                  {"name": "Chainaxe", "id": "44bc-c6b3-b079-2f9f", "hidden": false, "import": true, "sortIndex": 2, "targetId": "31a4-f8de-de6d-1fd9", "type": "selectionEntry"},
+                  {
+                    "name": "Big choppa",
+                    "id": "cab1-c26f-6517-76e9",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "e00c-a21f-04f2-caa2",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                  },
+                  {
+                    "name": "Power klaw",
+                    "id": "8c3e-1eeb-69e8-c858",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "8339-5261-c2e1-7f7e",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 20}]
+                  },
+                  {
+                    "name": "Power axe",
+                    "id": "383a-4e23-404b-b216",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4861-b77a-620c-f0d6",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                  }
+                ]
               }
             ]
           }

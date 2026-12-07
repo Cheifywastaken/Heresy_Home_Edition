@@ -1791,6 +1791,41 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Paired choppas",
+        "id": "7c43-ec33-828a-1105",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Impact (X)",
+            "id": "7258-9041-319b-4a69",
+            "hidden": false,
+            "targetId": "6ead-c31c-ab09-2f8c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact (A)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Choppa",
+            "id": "42b8-a9ae-cf90-c7c0",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "IM", "$text": "I", "typeId": "6eec-4093-f946-1014"},
+              {"name": "AM", "$text": "+1", "typeId": "03d0-6094-84f0-e27e"},
+              {"name": "SM", "$text": "S", "typeId": "4505-de6f-d4ae-6280"},
+              {"name": "AP", "$text": "-", "typeId": "a014-126b-3b7b-27e8"},
+              {"name": "D", "$text": "1", "typeId": "6a9d-4feb-065a-33e7"},
+              {"name": "Special Rules", "$text": "Impact (A)", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Traits", "$text": "Choppa", "typeId": "76e3-c188-bc65-3467"}
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
