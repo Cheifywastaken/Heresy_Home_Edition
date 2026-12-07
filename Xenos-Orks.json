@@ -3360,10 +3360,34 @@
                     "sortIndex": 4,
                     "constraints": [{"id": "44a9-6191-5009-e0d1", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
                     "entryLinks": [
-                      {"name": "Rokkit launcha", "id": "ec4f-0f90-5adc-6ac7", "hidden": false, "import": true, "targetId": "709d-1385-5dc8-31d4", "type": "selectionEntry"},
-                      {"name": "Burna", "id": "0609-2aca-1510-d5d3", "hidden": false, "import": true, "targetId": "c328-4b57-f203-2be3", "type": "selectionEntry"},
-                      {"name": "Big shoota", "id": "5cf8-5496-9aea-2a7c", "hidden": false, "import": true, "targetId": "8c39-e0d4-363d-b4b9", "type": "selectionEntry"},
-                      {"name": "Kombi-shoota", "id": "6882-254f-41d8-b7c1", "hidden": false, "import": true, "targetId": "e7b1-0627-6f1e-8ea1", "type": "selectionEntry"}
+                      {
+                        "name": "Rokkit launcha",
+                        "id": "ec4f-0f90-5adc-6ac7",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 8,
+                        "targetId": "709d-1385-5dc8-31d4",
+                        "type": "selectionEntry"
+                      },
+                      {"name": "Burna", "id": "0609-2aca-1510-d5d3", "hidden": false, "import": true, "sortIndex": 6, "targetId": "c328-4b57-f203-2be3", "type": "selectionEntry"},
+                      {
+                        "name": "Big shoota",
+                        "id": "5cf8-5496-9aea-2a7c",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 5,
+                        "targetId": "8c39-e0d4-363d-b4b9",
+                        "type": "selectionEntry"
+                      },
+                      {
+                        "name": "Kombi-shoota",
+                        "id": "6882-254f-41d8-b7c1",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 7,
+                        "targetId": "e7b1-0627-6f1e-8ea1",
+                        "type": "selectionEntry"
+                      }
                     ],
                     "modifiers": [
                       {
