@@ -14,6 +14,7 @@
       {"name": "Xenos-Ork Library", "id": "57ef-4341-f8f3-e99a", "targetId": "d228-7ffb-4da6-a24d", "type": "catalogue"},
       {"name": "Traits", "id": "b3c2-0455-0d40-1af6", "targetId": "df17-7a05-0826-6e22", "type": "catalogue"}
     ],
+    "categoryEntries": [{"name": "Kommandos Mob", "id": "93eb-430c-779d-4723", "hidden": false}],
     "entryLinks": [
       {
         "name": "Slugga Boyz Mob",
@@ -3235,6 +3236,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Kommandos Mob", "id": "2e4b-4221-49d3-0d4a", "hidden": false, "primary": false, "targetId": "93eb-430c-779d-4723"}],
         "costs": [
           {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10},
           {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
