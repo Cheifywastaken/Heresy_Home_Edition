@@ -3255,6 +3255,11 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "categoryLinks": [
+              {"name": "Infantry Model Type", "id": "fda9-add6-a8f4-cc9b", "hidden": false, "primary": false, "targetId": "594d-fa82-13cb-a345"},
+              {"name": "Skirmish Model Sub-Type", "id": "fc7e-3124-62b7-8137", "hidden": false, "primary": false, "targetId": "d2d6-5a84-672b-2833"},
+              {"name": "Light Model Sub-Type", "id": "b886-c954-e522-1d20", "hidden": false, "primary": false, "targetId": "f4ba-00e5-3d2e-eaac"}
+            ],
             "constraints": [
               {"id": "d1df-8e8b-7d96-21a4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 5},
               {"id": "5883-5470-1bf5-788f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 20}
