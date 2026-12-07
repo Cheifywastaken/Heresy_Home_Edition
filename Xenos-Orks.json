@@ -2532,6 +2532,10 @@
               {"name": "Infantry Model Type", "id": "a5ed-257b-a6b6-f986", "hidden": false, "primary": false, "targetId": "594d-fa82-13cb-a345"},
               {"name": "Command Model Sub-type", "id": "981c-cf6e-67ae-347c", "hidden": false, "primary": false, "targetId": "9871-cb62-5283-2216"}
             ],
+            "constraints": [
+              {"id": "f9b4-050d-ca9f-7c95", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "7140-90d7-ad3e-f2b0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
             "profiles": [
               {
                 "name": "Big Mek model",
