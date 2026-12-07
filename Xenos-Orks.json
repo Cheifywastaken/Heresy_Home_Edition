@@ -2997,10 +2997,11 @@
                 ],
                 "selectionEntryGroups": [
                   {
-                    "name": "1-5 may exchange Rokkit launcha for:",
-                    "id": "fd70-74d8-381e-5cbd",
+                    "name": "1-5 may exchange rokkit launcha for:",
+                    "id": "e155-ce2b-e76d-ba72",
+                    "flatten": false,
                     "hidden": false,
-                    "constraints": [{"id": "f2b0-6493-920d-3598", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "constraints": [{"id": "0a9c-2f2b-d4b4-0bd6", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Rokkit Pistol",
@@ -3013,15 +3014,6 @@
                         "modifiers": [{"field": "name", "type": "set", "value": "Two rokkit pistols"}]
                       },
                       {
-                        "name": "Tankhammer",
-                        "id": "e922-2fbc-91d2-a833",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "54ce-b5f7-d923-acf3",
-                        "type": "selectionEntry",
-                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
-                      },
-                      {
                         "name": "Kuncklebustas",
                         "id": "f45e-23eb-8d9b-3c95",
                         "hidden": false,
@@ -3029,27 +3021,23 @@
                         "targetId": "14d5-5a8b-2d15-bcb9",
                         "type": "selectionEntry",
                         "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                      },
+                      {
+                        "name": "Tankhammer",
+                        "id": "491a-b2d8-e7c9-3d82",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "54ce-b5f7-d923-acf3",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
                       }
                     ],
                     "modifiers": [
                       {
-                        "affects": "self.entries",
-                        "field": "f2b0-6493-920d-3598",
+                        "field": "0a9c-2f2b-d4b4-0bd6",
                         "type": "increment",
                         "value": 1,
-                        "repeats": [
-                          {
-                            "childId": "model",
-                            "childName": "model",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "repeats": 1,
-                            "roundUp": false,
-                            "scope": "unit",
-                            "shared": true,
-                            "value": 5
-                          }
-                        ]
+                        "repeats": [{"childId": "model", "field": "selections", "includeChildSelections": true, "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 5}]
                       }
                     ]
                   }
