@@ -3450,7 +3450,18 @@
                 "field": "hidden",
                 "type": "set",
                 "value": true,
-                "conditions": [{"childId": "any", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "lessThan", "value": 10}]
+                "conditions": [
+                  {
+                    "childId": "model",
+                    "childName": "model",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 10
+                  }
+                ]
               }
             ],
             "selectionEntryGroups": [
