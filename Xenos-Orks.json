@@ -2875,10 +2875,7 @@
             "import": true,
             "targetId": "1649-b000-40b3-7834",
             "type": "selectionEntry",
-            "constraints": [
-              {"id": "d106-cb5f-3bd2-1d28", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 3},
-              {"id": "3126-2846-debb-6ab8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-            ],
+            "constraints": [{"id": "d106-cb5f-3bd2-1d28", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 3}],
             "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
           }
         ],
@@ -3019,63 +3016,127 @@
                     "type": "selectionEntry",
                     "constraints": [{"id": "c807-a34d-0a0e-4c0b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
                   }
+                ],
+                "modifiers": [{"field": "hidden", "type": "set", "value": true}],
+                "selectionEntryGroups": [
+                  {
+                    "name": "1-5 may exchange rokkit launcha for:",
+                    "id": "e155-ce2b-e76d-ba72",
+                    "flatten": false,
+                    "hidden": false,
+                    "constraints": [{"id": "db86-6d74-55c2-bb1e", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "entryLinks": [
+                      {
+                        "name": "Rokkit Pistol",
+                        "id": "8a9f-80ac-cdc2-ed52",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 0,
+                        "targetId": "f3de-cc2f-f7e9-a61a",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "bf11-9e79-0b0f-05ea", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "modifiers": [{"field": "name", "type": "set", "value": "Two rokkit pistols"}]
+                      },
+                      {
+                        "name": "Kuncklebustas",
+                        "id": "f45e-23eb-8d9b-3c95",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "14d5-5a8b-2d15-bcb9",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "61a6-3fb0-b739-ff7d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                      },
+                      {
+                        "name": "Tankhammer",
+                        "id": "491a-b2d8-e7c9-3d82",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "54ce-b5f7-d923-acf3",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "19d4-58b1-c962-314d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "db86-6d74-55c2-bb1e",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "model",
+                            "childName": "model",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 5
+                          }
+                        ]
+                      }
+                    ]
+                  }
                 ]
               },
               {
-                "name": "1-5 may exchange rokkit launcha for:",
-                "id": "e155-ce2b-e76d-ba72",
-                "flatten": false,
+                "name": "Melee",
+                "id": "6d03-f660-a3db-bbc1",
+                "defaultSelectionEntryId": "ef81-c148-dc73-51e1",
                 "hidden": false,
-                "constraints": [{"id": "db86-6d74-55c2-bb1e", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                "constraints": [
+                  {"id": "8978-f05f-92a8-a5c0", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "932f-428b-49a8-2643", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
                 "entryLinks": [
                   {
-                    "name": "Rokkit Pistol",
-                    "id": "8a9f-80ac-cdc2-ed52",
+                    "name": "Chainsword",
+                    "id": "8d09-247f-5add-532c",
                     "hidden": false,
                     "import": true,
-                    "sortIndex": 0,
-                    "targetId": "f3de-cc2f-f7e9-a61a",
+                    "sortIndex": 1,
+                    "targetId": "78f4-4967-2896-c3a5",
                     "type": "selectionEntry",
-                    "constraints": [{"id": "bf11-9e79-0b0f-05ea", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                    "modifiers": [{"field": "name", "type": "set", "value": "Two rokkit pistols"}]
-                  },
-                  {
-                    "name": "Kuncklebustas",
-                    "id": "f45e-23eb-8d9b-3c95",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "14d5-5a8b-2d15-bcb9",
-                    "type": "selectionEntry",
-                    "constraints": [{"id": "61a6-3fb0-b739-ff7d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
-                  },
-                  {
-                    "name": "Tankhammer",
-                    "id": "491a-b2d8-e7c9-3d82",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "54ce-b5f7-d923-acf3",
-                    "type": "selectionEntry",
-                    "constraints": [{"id": "19d4-58b1-c962-314d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                    "constraints": [{"id": "db28-efa8-502c-3025", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
                   }
                 ],
-                "modifiers": [
+                "selectionEntryGroups": [
                   {
-                    "field": "db86-6d74-55c2-bb1e",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
+                    "name": "1-5 may exchange Chainsword for:",
+                    "id": "0584-cdcc-6d05-b428",
+                    "flatten": false,
+                    "hidden": false,
+                    "constraints": [{"id": "977e-a795-1262-87a5", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "entryLinks": [
                       {
-                        "childId": "model",
-                        "childName": "model",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "unit",
-                        "shared": true,
-                        "value": 5
+                        "name": "Charnabal sabre",
+                        "id": "5188-38d7-7992-45b4",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 3,
+                        "targetId": "e85f-734a-c587-e88b",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                      },
+                      {
+                        "name": "Heavy chainsword",
+                        "id": "aeb8-c3d4-a964-cbbc",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 2,
+                        "targetId": "e175-3b00-8885-b321",
+                        "type": "selectionEntry",
+                        "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "977e-a795-1262-87a5",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [{"childId": "model", "field": "selections", "includeChildSelections": true, "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 5}]
                       }
                     ]
                   }
