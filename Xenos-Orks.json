@@ -3014,7 +3014,7 @@
                         "sortIndex": 2,
                         "targetId": "f3de-cc2f-f7e9-a61a",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "bf11-9e79-0b0f-05ea", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}],
+                        "constraints": [{"id": "bf11-9e79-0b0f-05ea", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "modifiers": [{"field": "name", "type": "set", "value": "Two rokkit pistols"}]
                       },
                       {
@@ -3024,7 +3024,7 @@
                         "import": true,
                         "targetId": "14d5-5a8b-2d15-bcb9",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "61a6-3fb0-b739-ff7d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}],
+                        "constraints": [{"id": "61a6-3fb0-b739-ff7d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
                       },
                       {
@@ -3034,7 +3034,7 @@
                         "import": true,
                         "targetId": "54ce-b5f7-d923-acf3",
                         "type": "selectionEntry",
-                        "constraints": [{"id": "19d4-58b1-c962-314d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}],
+                        "constraints": [{"id": "19d4-58b1-c962-314d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
                       }
                     ],
