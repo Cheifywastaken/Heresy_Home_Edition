@@ -1278,11 +1278,51 @@
               {"id": "fa73-7810-3d12-a27c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "entryLinks": [
-              {"name": "Burna", "id": "18a9-3d85-2b5d-7019", "hidden": false, "import": true, "targetId": "c328-4b57-f203-2be3", "type": "selectionEntry"},
-              {"name": "Kustom mega-slugga", "id": "35dc-c338-70d1-173f", "hidden": false, "import": true, "targetId": "6cfd-50a4-0693-af61", "type": "selectionEntry"},
-              {"name": "Kustom mega-blasta", "id": "6b02-8f8d-d58d-3711", "hidden": false, "import": true, "targetId": "5e46-bd47-6afa-1a97", "type": "selectionEntry"},
-              {"name": "Power klaw", "id": "fd69-8610-d8b8-a56f", "hidden": false, "import": true, "targetId": "8339-5261-c2e1-7f7e", "type": "selectionEntry"},
-              {"name": "Killsaw", "id": "f055-4094-9424-f9ef", "hidden": false, "import": true, "targetId": "e366-4267-961d-9d83", "type": "selectionEntry"}
+              {
+                "name": "Burna",
+                "id": "18a9-3d85-2b5d-7019",
+                "hidden": false,
+                "import": true,
+                "targetId": "c328-4b57-f203-2be3",
+                "type": "selectionEntry",
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+              },
+              {
+                "name": "Kustom mega-slugga",
+                "id": "35dc-c338-70d1-173f",
+                "hidden": false,
+                "import": true,
+                "targetId": "6cfd-50a4-0693-af61",
+                "type": "selectionEntry",
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
+              },
+              {
+                "name": "Kustom mega-blasta",
+                "id": "6b02-8f8d-d58d-3711",
+                "hidden": false,
+                "import": true,
+                "targetId": "5e46-bd47-6afa-1a97",
+                "type": "selectionEntry",
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+              },
+              {
+                "name": "Power klaw",
+                "id": "fd69-8610-d8b8-a56f",
+                "hidden": false,
+                "import": true,
+                "targetId": "8339-5261-c2e1-7f7e",
+                "type": "selectionEntry",
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 20}]
+              },
+              {
+                "name": "Killsaw",
+                "id": "f055-4094-9424-f9ef",
+                "hidden": false,
+                "import": true,
+                "targetId": "e366-4267-961d-9d83",
+                "type": "selectionEntry",
+                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 20}]
+              }
             ],
             "selectionEntries": [
               {
