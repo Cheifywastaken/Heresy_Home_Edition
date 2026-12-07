@@ -1362,6 +1362,178 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Shokk attack gun",
+        "id": "1144-582d-01f8-9001",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Overload (X)",
+            "id": "f4c4-36fe-3f0b-91b0",
+            "hidden": false,
+            "targetId": "1d3a-d1e2-871a-63ae",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Overload (1)"}]
+          },
+          {
+            "name": "Shock (X)",
+            "id": "6651-b1e8-73cd-1117",
+            "hidden": false,
+            "targetId": "c6fd-28d0-3f80-672c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Shock (Suppressed)"}]
+          },
+          {
+            "name": "Unstable (X)",
+            "id": "864a-72f5-93ed-137c",
+            "hidden": false,
+            "targetId": "57ee-baa2-07d7-afc1",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Unstable (3)"}]
+          },
+          {
+            "name": "Ordnance (X)",
+            "id": "ba54-22ad-4d9f-f8dc",
+            "hidden": false,
+            "targetId": "b6b3-909a-b78a-3dbf",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Ordnance (R & FP)"}]
+          },
+          {
+            "name": "Blast (X)",
+            "id": "14ac-3790-b9dd-56ef",
+            "comment": "3\"",
+            "hidden": false,
+            "targetId": "8687-05f8-7034-412c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Blast (3\")"}]
+          },
+          {
+            "name": "Breaching (X)",
+            "id": "0c05-29e5-9d5b-3b1c",
+            "comment": "5+",
+            "hidden": false,
+            "targetId": "b094-0b64-eb57-aed6",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Breaching (4+)"}]
+          },
+          {
+            "name": "Critical Hit (X)",
+            "id": "923d-dc4a-036e-1da4",
+            "hidden": false,
+            "targetId": "fe5a-a52a-468f-3f88",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Critical Hit (6+)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Shokk attack gun",
+            "id": "2575-2658-3edc-5502",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "30", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "2D6", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {
+                "name": "Special Rules",
+                "$text": "Blast (3\"), Breaching (4+), Critical Hit (6+), Ordnance (R & FP), Overload (1), Shock (Suppressed), Unstable (3)",
+                "typeId": "5aad-137a-8ee2-63fd"
+              },
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Traktor blasta",
+        "id": "81df-b1f0-3eb1-f603",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy (X)",
+            "id": "d61b-34c2-bc4d-2bc6",
+            "hidden": false,
+            "targetId": "bc30-3b33-2683-01a2",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Heavy (R & RS)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Traktor blasta",
+            "id": "c5cf-5682-1c9b-0dd5",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "18", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "7", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "5", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "2", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Heavy (R & RS), Skyfire", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kustom force field",
+        "id": "95e0-7c69-e307-195e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Kustom force field",
+            "id": "14d7-7fa8-23c1-3770",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {"name": "Summary", "$text": "**A kustom force field provides a Unit with an\nInvulnerable Save. **", "typeId": "8e7d-a0ae-fd85-983c"},
+              {
+                "name": "Description",
+                "$text": "A Model with a kustom force field and any Unit it has joined gains a 5+ Invulnerable Save against all wounds inflicted as part of any Shooting Attack. While a Model with a kustom force field is Embarked on a Model with the Transport Sub-Type, the Model with the Transport Sub-Type gains a 5+ Invulnerable Save against all wounds inflicted as part of any Shooting Attack.",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grot oiler",
+        "id": "c132-9cf9-b65d-d1e3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Grot oiler",
+            "id": "005f-1a3d-035a-7b87",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {"name": "Summary", "$text": "**A grot oiler improves the value of X for the Model’s Battlesmith (X) Special Rule**", "typeId": "8e7d-a0ae-fd85-983c"},
+              {
+                "name": "Description",
+                "$text": "Grot oilers are treated as a special kind of Marker that is moved with the Model it belongs to but is ignored for all game purposes. A grot oiler may be expended once per Battle during any activation of the owning Model’s Battlesmith (X) Special Rule, before making an Intelligence Check for the Acting Model. During this activation of the Battlesmith (X) Special Rule, the value of X is improved by +1. The grot oiler Marker is then removed from play. Only a single grot oiler may be expended in this way per activation of the Battlesmith (X) Special Rule.",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
