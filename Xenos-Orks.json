@@ -2897,7 +2897,7 @@
                 "import": true,
                 "targetId": "c826-c6cf-052b-d118",
                 "type": "selectionEntry",
-                "constraints": [{"id": "d607-78b1-445a-4b4a", "field": "selections", "scope": "unit", "shared": true, "type": "max", "value": 1}],
+                "constraints": [{"id": "d607-78b1-445a-4b4a", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 1}],
                 "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 30}]
               },
               {
@@ -2908,8 +2908,8 @@
                 "targetId": "1649-b000-40b3-7834",
                 "type": "selectionEntry",
                 "constraints": [
-                  {"id": "383c-2310-bca8-390c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
-                  {"id": "d106-cb5f-3bd2-1d28", "field": "selections", "scope": "unit", "shared": true, "type": "max", "value": 3}
+                  {"id": "383c-2310-bca8-390c", "field": "selections", "includeChildForces": true, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "d106-cb5f-3bd2-1d28", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 3}
                 ],
                 "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
               }
@@ -3006,7 +3006,7 @@
                     "name": "1-5 may exchange Rokkit launcha for:",
                     "id": "fd70-74d8-381e-5cbd",
                     "hidden": false,
-                    "constraints": [{"id": "f2b0-6493-920d-3598", "field": "selections", "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "constraints": [{"id": "f2b0-6493-920d-3598", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Rokkit Pistol",
@@ -3039,6 +3039,7 @@
                     ],
                     "modifiers": [
                       {
+                        "affects": "self.entries",
                         "field": "f2b0-6493-920d-3598",
                         "type": "increment",
                         "value": 1,
