@@ -3004,7 +3004,7 @@
                     "id": "e155-ce2b-e76d-ba72",
                     "flatten": false,
                     "hidden": false,
-                    "constraints": [{"id": "0a9c-2f2b-d4b4-0bd6", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "constraints": [{"id": "db86-6d74-55c2-bb1e", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Rokkit Pistol",
@@ -3040,10 +3040,22 @@
                     ],
                     "modifiers": [
                       {
-                        "field": "0a9c-2f2b-d4b4-0bd6",
+                        "field": "db86-6d74-55c2-bb1e",
                         "type": "increment",
                         "value": 1,
-                        "repeats": [{"childId": "model", "field": "selections", "includeChildSelections": true, "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 5}]
+                        "repeats": [
+                          {
+                            "childId": "model",
+                            "childName": "model",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 5
+                          }
+                        ]
                       }
                     ]
                   }
