@@ -3304,8 +3304,16 @@
                   {"id": "0cfa-ab55-cc37-ee88", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "entryLinks": [
-                  {"name": "Shoota", "id": "0399-438e-e3fc-ad81", "hidden": false, "import": true, "targetId": "9b05-0c06-f055-2a6e", "type": "selectionEntry"},
-                  {"name": "Paired choppas", "id": "0600-3a9b-77e0-57dc", "hidden": false, "import": true, "targetId": "7c43-ec33-828a-1105", "type": "selectionEntry"}
+                  {"name": "Shoota", "id": "0399-438e-e3fc-ad81", "hidden": false, "import": true, "sortIndex": 2, "targetId": "9b05-0c06-f055-2a6e", "type": "selectionEntry"},
+                  {
+                    "name": "Paired choppas",
+                    "id": "0600-3a9b-77e0-57dc",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "7c43-ec33-828a-1105",
+                    "type": "selectionEntry"
+                  }
                 ],
                 "selectionEntries": [
                   {
@@ -3349,6 +3357,7 @@
                     "id": "1acd-9ca9-0222-62c2",
                     "flatten": false,
                     "hidden": false,
+                    "sortIndex": 4,
                     "constraints": [{"id": "44a9-6191-5009-e0d1", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
                     "entryLinks": [
                       {"name": "Rokkit launcha", "id": "ec4f-0f90-5adc-6ac7", "hidden": false, "import": true, "targetId": "709d-1385-5dc8-31d4", "type": "selectionEntry"},
