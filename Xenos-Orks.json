@@ -2425,7 +2425,20 @@
               {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
               {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0}
             ],
-            "entryLinks": [{"name": "Burna", "id": "cd03-241c-a8ee-c1e9", "hidden": false, "import": true, "targetId": "c328-4b57-f203-2be3", "type": "selectionEntry"}],
+            "entryLinks": [
+              {
+                "name": "Burna",
+                "id": "cd03-241c-a8ee-c1e9",
+                "hidden": false,
+                "import": true,
+                "targetId": "c328-4b57-f203-2be3",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "26e1-eaeb-7d02-ebd9", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5af3-e93a-e6fe-5712", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
             "profiles": [
               {
                 "name": "Burna boy",
