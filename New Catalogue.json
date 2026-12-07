@@ -52,6 +52,12 @@
         "id": "9077-8d8a-1a42-8b15",
         "description": "**Ramshackle Vehicles are easier to repair**\n\n\nWhenever a Model with this special rule is the Target Model of the Battlesmith (X) Special Rule, the Acting Model adds a modifier of +2 to the Intelligence Check to use the Battlesmith (X) Special Rule.",
         "hidden": false
+      },
+      {
+        "name": "Targeted (X)",
+        "id": "25c8-c1be-1a33-d526",
+        "description": "**A weapon with this special rule changes the hit roll**\n\n\nWhen making an attack with a weapon with any variant of the Targeted (X) Special Rule ignore the model's Ballistic Skill when making the attack roll instead a hit is scored on a dice roll equal to or greater than the value of this Special rule.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -1531,6 +1537,257 @@
                 "$text": "Grot oilers are treated as a special kind of Marker that is moved with the Model it belongs to but is ignored for all game purposes. A grot oiler may be expended once per Battle during any activation of the owning Model’s Battlesmith (X) Special Rule, before making an Intelligence Check for the Acting Model. During this activation of the Battlesmith (X) Special Rule, the value of X is improved by +1. The grot oiler Marker is then removed from play. Only a single grot oiler may be expended in this way per activation of the Battlesmith (X) Special Rule.",
                 "typeId": "9944-2f6d-d61b-03b5"
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rokkit Pistol",
+        "id": "f3de-cc2f-f7e9-a61a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Rokkit Pistol",
+            "id": "f021-269c-60a0-980a",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "24", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "6", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "1", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Missile", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tankhammer",
+        "id": "54ce-b5f7-d923-acf3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armour-Breaker (X)",
+            "id": "cbfa-49fa-4614-83a4",
+            "hidden": false,
+            "targetId": "3009-9bbb-a8f6-1b47",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Armour-breaker (5+)"}]
+          },
+          {
+            "name": "Breaching (X)",
+            "id": "faf5-d4a3-609d-0805",
+            "hidden": false,
+            "targetId": "b094-0b64-eb57-aed6",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Breaching (6+)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Tankhammer",
+            "id": "a56a-87ce-b93b-3b51",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "IM", "$text": "-2", "typeId": "6eec-4093-f946-1014"},
+              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
+              {"name": "SM", "$text": "8", "typeId": "4505-de6f-d4ae-6280"},
+              {"name": "AP", "$text": "3", "typeId": "a014-126b-3b7b-27e8"},
+              {"name": "D", "$text": "2", "typeId": "6a9d-4feb-065a-33e7"},
+              {"name": "Special Rules", "$text": "Armour-breaker (5+), Breaching (6+)", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Traits", "$text": "", "typeId": "76e3-c188-bc65-3467"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kuncklebustas",
+        "id": "14d5-5a8b-2d15-bcb9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armour-Breaker (X)",
+            "id": "8334-ca96-5ce6-4051",
+            "hidden": false,
+            "targetId": "3009-9bbb-a8f6-1b47",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Armour-Breaker (6+)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Kuncklebustas",
+            "id": "5609-384f-0314-28a7",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "IM", "$text": "-1", "typeId": "6eec-4093-f946-1014"},
+              {"name": "AM", "$text": "+1", "typeId": "03d0-6094-84f0-e27e"},
+              {"name": "SM", "$text": "+2", "typeId": "4505-de6f-d4ae-6280"},
+              {"name": "AP", "$text": "4", "typeId": "a014-126b-3b7b-27e8"},
+              {"name": "D", "$text": "2", "typeId": "6a9d-4feb-065a-33e7"},
+              {"name": "Special Rules", "$text": "Armour-breaker (6+)", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Traits", "$text": "", "typeId": "76e3-c188-bc65-3467"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pulsa rokkit",
+        "id": "c826-c6cf-052b-d118",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Blast (X)",
+            "id": "a68b-2452-659b-e1fb",
+            "hidden": false,
+            "targetId": "8687-05f8-7034-412c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Blast (3\")"}]
+          },
+          {
+            "name": "Barrage (X)",
+            "id": "b929-d55e-cce3-ddb0",
+            "hidden": false,
+            "targetId": "85f5-3a91-69f4-c3b7",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Barrage (1)"}]
+          },
+          {
+            "name": "Limited (X)",
+            "id": "d7e8-9469-f1a8-8bfe",
+            "hidden": false,
+            "targetId": "fe57-5bea-a3de-1e60",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Limited (1)"}]
+          },
+          {
+            "name": "Shock (X)",
+            "id": "e3bb-d260-c2d6-723b",
+            "hidden": false,
+            "targetId": "c6fd-28d0-3f80-672c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Shock (Pinned, Suppressed, Stunned)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Pulsa rokkit",
+            "id": "64f8-9514-f204-5428",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "18", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "7", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "2", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Barrage (1), Blast (3\"), Limited (1), Shock (Pinned, Suppressed, Stunned)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tankbusta bombs",
+        "id": "982c-d642-8c8d-b891",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Armourbane", "id": "99ba-d6a3-7789-68aa", "hidden": false, "targetId": "36ee-4c54-bced-a696", "type": "rule"},
+          {"name": "Detonation", "id": "9ca7-e83d-5a22-173c", "hidden": false, "targetId": "7349-9e80-c051-c22f", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Tankbusta bombs",
+            "id": "2cb5-8cdd-165b-4966",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "IM", "$text": "-3", "typeId": "6eec-4093-f946-1014"},
+              {"name": "AM", "$text": "1", "typeId": "03d0-6094-84f0-e27e"},
+              {"name": "SM", "$text": "9", "typeId": "4505-de6f-d4ae-6280"},
+              {"name": "AP", "$text": "2", "typeId": "a014-126b-3b7b-27e8"},
+              {"name": "D", "$text": "4", "typeId": "6a9d-4feb-065a-33e7"},
+              {"name": "Special Rules", "$text": "Armourbane, Detonation", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Traits", "$text": "", "typeId": "76e3-c188-bc65-3467"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bomb squig",
+        "id": "1649-b000-40b3-7834",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Armourbane", "id": "8e69-2506-1099-6699", "hidden": false, "targetId": "36ee-4c54-bced-a696", "type": "rule"},
+          {
+            "name": "Breaching (X)",
+            "id": "7eb1-5919-3ea7-152c",
+            "hidden": false,
+            "targetId": "b094-0b64-eb57-aed6",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Breaching (6+)"}]
+          },
+          {
+            "name": "Critical Hit (X)",
+            "id": "2a0b-50a1-5f99-77af",
+            "hidden": false,
+            "targetId": "fe5a-a52a-468f-3f88",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Critical Hit (6+)"}]
+          },
+          {
+            "name": "Limited (X)",
+            "id": "d110-c436-66b1-6b2d",
+            "hidden": false,
+            "targetId": "fe57-5bea-a3de-1e60",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Limited (1)"}]
+          },
+          {
+            "name": "Targeted (X)",
+            "id": "a496-51d3-e6a7-ec8d",
+            "hidden": false,
+            "targetId": "25c8-c1be-1a33-d526",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Targeted (3+)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Bomb squig",
+            "id": "4d75-ffe1-1626-4e9b",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "12", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "8", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "3", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Armourbane, Breaching (6+), Critical Hit (6+), Limited (1), Targeted (+3)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
             ]
           }
         ]
