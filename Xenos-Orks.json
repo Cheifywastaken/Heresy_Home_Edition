@@ -2907,7 +2907,10 @@
                 "import": true,
                 "targetId": "1649-b000-40b3-7834",
                 "type": "selectionEntry",
-                "constraints": [{"id": "d106-cb5f-3bd2-1d28", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 3}],
+                "constraints": [
+                  {"id": "d106-cb5f-3bd2-1d28", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 3},
+                  {"id": "3126-2846-debb-6ab8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
                 "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
               }
             ],
@@ -3008,7 +3011,7 @@
                         "id": "8a9f-80ac-cdc2-ed52",
                         "hidden": false,
                         "import": true,
-                        "sortIndex": 1,
+                        "sortIndex": 2,
                         "targetId": "f3de-cc2f-f7e9-a61a",
                         "type": "selectionEntry",
                         "modifiers": [{"field": "name", "type": "set", "value": "Two rokkit pistols"}]
