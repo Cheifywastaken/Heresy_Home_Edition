@@ -6402,7 +6402,7 @@
         "type": "unit",
         "categoryLinks": [{"name": "Warlord or Lord of War", "id": "8611-9373-a892-da5b", "primary": false, "targetId": "3420-1652-ccd9-aa8e"}],
         "costs": [
-          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 500},
+          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 450},
           {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
           {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
           {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
@@ -6567,9 +6567,20 @@
                     "id": "a52c-93c0-4a93-3518",
                     "hidden": false,
                     "import": true,
+                    "sortIndex": 1,
                     "targetId": "9a45-5e40-1e27-8905",
                     "type": "selectionEntry",
-                    "constraints": [{"id": "36d7-7709-585e-9785", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 25}]
+                  },
+                  {
+                    "name": "Plasma decimator",
+                    "id": "5d25-dcb7-b415-0bc9",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "fbb4-3dfd-a718-f92e",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 15}]
                   }
                 ]
               },
@@ -6729,6 +6740,73 @@
               {"name": "D", "$text": "4", "typeId": "88c3-1ca5-7dc1-f291"},
               {"name": "Special Rules", "$text": "Shieldbreaker, Armourbane, Limited (1)", "typeId": "5aad-137a-8ee2-63fd"},
               {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Plasma decimator",
+        "id": "fbb4-3dfd-a718-f92e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "7b3b-d929-e510-b2d9",
+            "hidden": false,
+            "targetId": "b094-0b64-eb57-aed6",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Breaching (4+)"}]
+          },
+          {
+            "name": "Overload (X)",
+            "id": "a484-0786-fd37-a023",
+            "hidden": false,
+            "targetId": "1d3a-d1e2-871a-63ae",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Overload (2)"}]
+          },
+          {
+            "name": "Blast (X)",
+            "id": "4fcd-6a50-790a-527e",
+            "hidden": false,
+            "targetId": "8687-05f8-7034-412c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Blast (5\")"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Plasma decimator (Sustained)",
+            "id": "1756-50f1-3759-7557",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "48", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "6", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "8", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "2", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Breaching (4+)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Plasma", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          },
+          {
+            "name": "Plasma decimator (Maximal)",
+            "id": "6fa8-850c-e19e-e7d8",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "48", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "9", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "3", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Blast (5\") Overload (2) Breaching (4+)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Plasma", "typeId": "1247-79d2-6cc1-8a03"}
             ]
           }
         ]
