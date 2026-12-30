@@ -6402,7 +6402,7 @@
         "type": "unit",
         "categoryLinks": [{"name": "Warlord or Lord of War", "id": "8611-9373-a892-da5b", "primary": false, "targetId": "3420-1652-ccd9-aa8e"}],
         "costs": [
-          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 450},
+          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 475},
           {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
           {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
           {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
@@ -6453,7 +6453,31 @@
               {"id": "0496-3c5c-ed87-3d35", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ]
           },
-          {"name": "Questoris Vows", "id": "a981-27b1-0e94-f9bb", "hidden": false, "import": true, "targetId": "579c-d472-2e49-a276", "type": "selectionEntryGroup"}
+          {"name": "Questoris Vows", "id": "a981-27b1-0e94-f9bb", "hidden": false, "import": true, "targetId": "579c-d472-2e49-a276", "type": "selectionEntryGroup"},
+          {
+            "name": "Twin meltagun",
+            "id": "65a0-6046-048d-c568",
+            "hidden": false,
+            "import": true,
+            "targetId": "1332-2e55-14cb-aad5",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "b0aa-011e-db3a-c97d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "80a9-40ac-4a6b-c48a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Twin meltagun",
+            "id": "9edd-a2e4-ae67-16ad",
+            "hidden": false,
+            "import": true,
+            "targetId": "1332-2e55-14cb-aad5",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "7309-7a9b-5e9d-bd6d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "7f56-20e3-373b-4423", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
         ],
         "infoLinks": [
           {"name": "[Allegiance]", "id": "c76f-7fa4-cb71-5de6", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"},
@@ -6472,7 +6496,7 @@
             "hidden": false,
             "targetId": "da5b-b871-20da-3e70",
             "type": "rule",
-            "modifiers": [{"field": "name", "type": "set", "value": "Explodes (6+)"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Explodes (5+)"}]
           },
           {
             "name": "Vanguard (X)",
@@ -6570,6 +6594,7 @@
                     "sortIndex": 0,
                     "targetId": "9a45-5e40-1e27-8905",
                     "type": "selectionEntry",
+                    "constraints": [{"id": "0f19-a516-3b98-bead", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 25}]
                   },
                   {
@@ -6580,6 +6605,27 @@
                     "sortIndex": 0,
                     "targetId": "fbb4-3dfd-a718-f92e",
                     "type": "selectionEntry",
+                    "constraints": [{"id": "d6a3-8784-4e3a-a962", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 20}]
+                  },
+                  {
+                    "name": "Thundercoil harpoon",
+                    "id": "a7ff-cd2f-ea82-7fe4",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5ff1-bad6-6be9-8335",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "58e2-8eaf-2f0e-504f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 30}]
+                  },
+                  {
+                    "name": "Conflagration cannon",
+                    "id": "c3a0-b1ec-bdd3-eccc",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5a22-3bb9-b29a-2513",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "c88a-b7c7-741b-1570", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 15}]
                   }
                 ]
@@ -6807,6 +6853,152 @@
               {"name": "D", "$text": "3", "typeId": "88c3-1ca5-7dc1-f291"},
               {"name": "Special Rules", "$text": "Blast (5\") Overload (2) Breaching (4+)", "typeId": "5aad-137a-8ee2-63fd"},
               {"name": "Traits", "$text": "Plasma", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thundercoil harpoon",
+        "id": "5ff1-bad6-6be9-8335",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Ordnance (X)",
+            "id": "a8be-7cec-658d-ea1a",
+            "hidden": false,
+            "targetId": "b6b3-909a-b78a-3dbf",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Ordnance (D)"}]
+          },
+          {"name": "Armourbane", "id": "68e1-dba9-1a84-34a7", "hidden": false, "targetId": "36ee-4c54-bced-a696", "type": "rule"},
+          {
+            "name": "Shock (X)",
+            "id": "2b35-69c6-e072-4af2",
+            "hidden": false,
+            "targetId": "c6fd-28d0-3f80-672c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Shock (Stunned)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Thundercoil harpoon",
+            "id": "6144-f7ef-508b-abfd",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "12", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "10", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "2", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "6", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Armourbane, Ordnance (D), Shock(Stunned)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          },
+          {
+            "name": "Thundercoil harpoon",
+            "id": "848a-68d2-d3bd-5394",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "IM", "$text": "-1", "typeId": "6eec-4093-f946-1014"},
+              {"name": "AM", "$text": "A", "typeId": "03d0-6094-84f0-e27e"},
+              {"name": "SM", "$text": "+2", "typeId": "4505-de6f-d4ae-6280"},
+              {"name": "AP", "$text": "2", "typeId": "a014-126b-3b7b-27e8"},
+              {"name": "D", "$text": "3", "typeId": "6a9d-4feb-065a-33e7"},
+              {"name": "Special Rules", "$text": "Shock(Stunned)", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Conflagration cannon",
+        "id": "5a22-3bb9-b29a-2513",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy (X)",
+            "id": "ce03-09fd-4546-fb3f",
+            "hidden": false,
+            "targetId": "bc30-3b33-2683-01a2",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Heavy (AP)"}]
+          },
+          {
+            "name": "Panic (X)",
+            "id": "f758-d53f-a65c-56f5",
+            "hidden": false,
+            "targetId": "82a7-f471-3fda-6ca1",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Panic (3)"}]
+          },
+          {
+            "name": "Template",
+            "id": "1f7f-2deb-a550-3a29",
+            "hidden": false,
+            "targetId": "7df2-9e88-3285-cf6a",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Template (Hellstorm)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Conflagration cannon",
+            "id": "722f-dec1-b51c-cb85",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "Template", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "7", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "2", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Template (Hellstorm), Heavy (AP), Panic (3)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Flame", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Twin meltagun",
+        "id": "1332-2e55-14cb-aad5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Melta (X)",
+            "id": "5999-2208-be10-d7b7",
+            "hidden": false,
+            "targetId": "8ef6-917e-93da-43c3",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Melta (6)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Twin meltagun",
+            "id": "11dc-a4ac-38c6-df1f",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "12", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "8", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "2", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "3", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Melta (6)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Melta", "typeId": "1247-79d2-6cc1-8a03"}
             ]
           }
         ]
