@@ -6462,20 +6462,8 @@
             "targetId": "1332-2e55-14cb-aad5",
             "type": "selectionEntry",
             "constraints": [
-              {"id": "b0aa-011e-db3a-c97d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "80a9-40ac-4a6b-c48a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-            ]
-          },
-          {
-            "name": "Twin meltagun",
-            "id": "9edd-a2e4-ae67-16ad",
-            "hidden": false,
-            "import": true,
-            "targetId": "1332-2e55-14cb-aad5",
-            "type": "selectionEntry",
-            "constraints": [
-              {"id": "7309-7a9b-5e9d-bd6d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "7f56-20e3-373b-4423", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+              {"id": "b0aa-011e-db3a-c97d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+              {"id": "80a9-40ac-4a6b-c48a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
             ]
           }
         ],
