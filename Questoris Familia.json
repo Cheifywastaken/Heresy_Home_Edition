@@ -896,6 +896,15 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Knight Dominus",
+        "id": "e8dc-3b80-906b-d0d2",
+        "hidden": false,
+        "import": true,
+        "targetId": "0003-ea3d-5d7b-6d54",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Lord of War", "id": "f4a9-5fd3-2cd2-5241", "hidden": false, "primary": true, "targetId": "a46f-a465-0ead-d6b8"}]
       }
     ],
     "forceEntries": [
