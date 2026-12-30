@@ -6569,10 +6569,7 @@
                     "import": true,
                     "targetId": "9a45-5e40-1e27-8905",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {"id": "36d7-7709-585e-9785", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
-                      {"id": "2959-bb21-c9b2-ee1d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-                    ]
+                    "constraints": [{"id": "36d7-7709-585e-9785", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
                   }
                 ]
               },
@@ -6593,7 +6590,7 @@
                     "import": true,
                     "targetId": "262f-f5de-324d-b6b3",
                     "type": "selectionEntry",
-                    "constraints": [{"id": "bb89-1a1c-f5fd-d84e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 3}],
+                    "constraints": [{"id": "bb89-1a1c-f5fd-d84e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
                     "modifiers": [{"field": "name", "type": "set", "value": "2x Shieldbreaker missiles"}]
                   },
                   {
