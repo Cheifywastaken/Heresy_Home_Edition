@@ -1850,6 +1850,12 @@
         "id": "5482-aadd-5fe0-a6ab",
         "description": "Models with this Special Rule can shoot at multiple targets at full Ballistic Skill.\n\n\nWhen making multiple Shooting Attacks in the same Shooting Phase, a Model with this Special Rule and the Vehicle Type does not have to make all attacks as Snap Shots.",
         "hidden": false
+      },
+      {
+        "name": "Shieldbreaker",
+        "id": "b070-a369-dc79-b7ff",
+        "description": "**Worsens Invulnerable saves**\n\n\nInvulnerable saves may not be taken against Wounds or Hull points inflicted by a\nweapon with this type.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -6375,6 +6381,349 @@
             "import": true,
             "targetId": "3f02-d062-0d02-f83d",
             "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "name": "Knight Dominus",
+        "id": "0003-ea3d-5d7b-6d54",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 13,
+        "type": "unit",
+        "categoryLinks": [{"name": "Warlord or Lord of War", "id": "8611-9373-a892-da5b", "primary": false, "targetId": "3420-1652-ccd9-aa8e"}],
+        "costs": [
+          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 500},
+          {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
+          {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
+          {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+          {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+          {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+          {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+          {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
+          {"name": "Primary Detachment", "typeId": "394e-d166-d4e5-022a", "value": 0},
+          {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "a41d-8ffd-faee-c364",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Household Rank Prime Advantages",
+                "id": "5b89-42f1-ed5b-6ff1",
+                "hidden": false,
+                "import": true,
+                "targetId": "682c-89df-2b40-9302",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "category",
+                "type": "add",
+                "value": "ec63-43fc-c5f5-945d",
+                "conditions": [{"childId": "a46f-a465-0ead-d6b8", "field": "selections", "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "Ion Shield",
+            "id": "412e-8bb2-3084-b59b",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "b6e2-d84c-ca4a-c4db",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "72af-c5f6-703b-72ed", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "0496-3c5c-ed87-3d35", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {"name": "Questoris Vows", "id": "a981-27b1-0e94-f9bb", "hidden": false, "import": true, "targetId": "579c-d472-2e49-a276", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [
+          {"name": "[Allegiance]", "id": "c76f-7fa4-cb71-5de6", "hidden": false, "targetId": "bb66-f1f6-4d65-5a07", "type": "profile"},
+          {"name": "[Questoris Familia]", "id": "a2a1-044d-442a-26d3", "hidden": false, "targetId": "32ec-1c1a-df63-3253", "type": "profile"},
+          {
+            "name": "Auto-Repair (X)",
+            "id": "790a-d1e1-5225-13a4",
+            "hidden": false,
+            "targetId": "3973-ed50-1482-ff4a",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Auto-Repair (4+)"}]
+          },
+          {
+            "name": "Explodes (X)",
+            "id": "9a35-1f4c-96b0-2bfb",
+            "hidden": false,
+            "targetId": "da5b-b871-20da-3e70",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Explodes (6+)"}]
+          },
+          {
+            "name": "Vanguard (X)",
+            "id": "3e78-3593-15e3-cc91",
+            "hidden": false,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Vanguard (2)"}]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [{"childId": "b7a1-629f-9d60-c2a9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "remove",
+            "value": "3420-1652-ccd9-aa8e",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {"childId": "9c71-cdfc-f4ae-07cb", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "4e1e-944f-a1c1-a9a8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}
+                ]
+              }
+            ]
+          },
+          {"field": "category", "type": "add", "value": "8d49-126f-5500-aa28"}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Knight Dominus",
+            "id": "7515-0c8e-628a-9681",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "model",
+            "categoryLinks": [
+              {"name": "Knight Model Sub-Type", "id": "5546-33ca-e9c4-da53", "primary": false, "targetId": "9a7d-3145-7edf-407a"},
+              {"name": "Vehicle Model Type", "id": "6844-3fac-5a4e-eee5", "primary": false, "targetId": "aa5a-c9fd-1eb1-7a45"}
+            ],
+            "constraints": [
+              {"id": "3a1c-6628-eb4b-fb91", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "b9bf-8ee4-6ded-6c17", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "profiles": [
+              {
+                "name": "Knight Dominus",
+                "id": "1c89-3b72-5b59-3680",
+                "hidden": false,
+                "typeId": "f99e-9f4d-2075-5a0a",
+                "typeName": "Knight",
+                "characteristics": [
+                  {"name": "Type", "$text": "Vehicle (Knight, Heavy)", "typeId": "9aef-15c8-8a1e-e4eb"},
+                  {"name": "M", "$text": "10", "typeId": "5c03-7611-0933-bd64"},
+                  {"name": "WS", "$text": "4", "typeId": "dde5-e5bd-3253-000c"},
+                  {"name": "BS", "$text": "4", "typeId": "ba34-f6fb-6bdb-c847"},
+                  {"name": "S", "$text": "8", "typeId": "fec9-962a-96e4-62cf"},
+                  {"name": "Front", "$text": "13", "typeId": "49c5-6008-40ba-3781"},
+                  {"name": "Rear", "$text": "12", "typeId": "c974-3f7c-76d2-98a3"},
+                  {"name": "I", "$text": "3", "typeId": "f93c-1749-e2e9-3ab1"},
+                  {"name": "A", "$text": "3", "typeId": "2903-ca70-471c-2741"},
+                  {"name": "HP", "$text": "14", "typeId": "c427-cd22-b0d1-4db7"}
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Options",
+            "id": "073b-643f-6bd3-80d9",
+            "hidden": false,
+            "sortIndex": 2,
+            "selectionEntryGroups": [
+              {
+                "name": "Must select two of the following:",
+                "id": "405d-8328-f59e-1cbb",
+                "hidden": false,
+                "sortIndex": 1,
+                "constraints": [
+                  {"id": "cf2a-b2ba-957c-07c8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "b070-d877-2b32-22f5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Volcano lance",
+                    "id": "a52c-93c0-4a93-3518",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "9a45-5e40-1e27-8905",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "36d7-7709-585e-9785", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+                      {"id": "2959-bb21-c9b2-ee1d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Must select three of the following:",
+                "id": "b636-f74b-377f-aaf7",
+                "defaultSelectionEntryId": "87fe-2c32-9a72-dbd6",
+                "hidden": false,
+                "constraints": [
+                  {"id": "7271-20f6-65d3-a9df", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 3},
+                  {"id": "aa16-3ce1-f604-4402", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Shieldbreaker missile",
+                    "id": "2510-8647-7ed2-bee7",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "262f-f5de-324d-b6b3",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "bb89-1a1c-f5fd-d84e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 3}],
+                    "modifiers": [{"field": "name", "type": "set", "value": "2x Shieldbreaker missiles"}]
+                  },
+                  {
+                    "name": "Twin siegebreaker cannon",
+                    "id": "4c6f-0b80-a6ee-e744",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "61d6-76cd-c616-150e",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "1181-6af2-4d53-c426", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Volcano lance",
+        "id": "9a45-5e40-1e27-8905",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Armourbane", "id": "dc02-ac47-6961-e89c", "hidden": false, "targetId": "36ee-4c54-bced-a696", "type": "rule"},
+          {
+            "name": "Ordnance (X)",
+            "id": "368a-daf5-3a66-501d",
+            "hidden": false,
+            "targetId": "b6b3-909a-b78a-3dbf",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Ordnance (D)"}]
+          },
+          {
+            "name": "Blast (X)",
+            "id": "4fbf-1e11-48d4-90c3",
+            "hidden": false,
+            "targetId": "8687-05f8-7034-412c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Blast (3\")"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Volcano lance",
+            "id": "0f2e-2c5f-1c08-f6d3",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "80", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "12", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "2", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "4", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Ordnance (D), Armourbane, Blast (3\")", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Las", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Twin siegebreaker cannon",
+        "id": "61d6-76cd-c616-150e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy (X)",
+            "id": "eb33-e60c-aeaf-a568",
+            "hidden": false,
+            "targetId": "bc30-3b33-2683-01a2",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Heavy (FP)"}]
+          },
+          {
+            "name": "Stun (X)",
+            "id": "a434-5897-b94a-163b",
+            "hidden": false,
+            "targetId": "c7c1-bbc9-f852-6f71",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Stun (1)"}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Twin siegebreaker cannon",
+            "id": "de0e-c158-02a6-47df",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "48", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "2", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "7", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "4", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "2", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Heavy (FP), Stun(1)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "Auto", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shieldbreaker missile",
+        "id": "262f-f5de-324d-b6b3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Limited (X)",
+            "id": "41fe-48a0-cce9-0a86",
+            "hidden": false,
+            "targetId": "fe57-5bea-a3de-1e60",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "set", "value": "Limited (1)"}]
+          },
+          {"name": "Armourbane", "id": "1f1a-ee26-827d-3500", "hidden": false, "targetId": "36ee-4c54-bced-a696", "type": "rule"},
+          {"name": "Shieldbreaker", "id": "60f8-0369-92b7-0636", "hidden": false, "targetId": "b070-a369-dc79-b7ff", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Shieldbreaker missile",
+            "id": "b664-172a-3d5b-f0d6",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "R", "$text": "48", "typeId": "cdb0-8654-6840-1037"},
+              {"name": "FP", "$text": "1", "typeId": "5037-1f27-1790-e355"},
+              {"name": "RS", "$text": "9", "typeId": "b9da-ee13-79f9-fa63"},
+              {"name": "AP", "$text": "3", "typeId": "7a23-0248-2b94-5951"},
+              {"name": "D", "$text": "4", "typeId": "88c3-1ca5-7dc1-f291"},
+              {"name": "Special Rules", "$text": "Shieldbreaker, Armourbane, Limited (1)", "typeId": "5aad-137a-8ee2-63fd"},
+              {"name": "Traits", "$text": "", "typeId": "1247-79d2-6cc1-8a03"}
+            ]
           }
         ]
       }
