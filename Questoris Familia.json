@@ -6567,7 +6567,7 @@
                     "id": "a52c-93c0-4a93-3518",
                     "hidden": false,
                     "import": true,
-                    "sortIndex": 1,
+                    "sortIndex": 0,
                     "targetId": "9a45-5e40-1e27-8905",
                     "type": "selectionEntry",
                     "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 25}]
@@ -6577,7 +6577,7 @@
                     "id": "5d25-dcb7-b415-0bc9",
                     "hidden": false,
                     "import": true,
-                    "sortIndex": 2,
+                    "sortIndex": 0,
                     "targetId": "fbb4-3dfd-a718-f92e",
                     "type": "selectionEntry",
                     "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 15}]
