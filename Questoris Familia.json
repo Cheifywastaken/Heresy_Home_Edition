@@ -6441,12 +6441,12 @@
             ]
           },
           {
-            "name": "Ion Shield",
+            "name": "Ionic Flare Shield",
             "id": "412e-8bb2-3084-b59b",
             "hidden": false,
             "import": true,
             "sortIndex": 3,
-            "targetId": "b6e2-d84c-ca4a-c4db",
+            "targetId": "8e65-c8a3-bc6c-c559",
             "type": "selectionEntry",
             "constraints": [
               {"id": "72af-c5f6-703b-72ed", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
